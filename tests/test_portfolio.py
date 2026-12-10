@@ -50,8 +50,10 @@ class TestPortfolioApp(unittest.TestCase):
             self.assertIn("Expenses Tracker", html)
             self.assertIn("Comprehensive Implementation Highlights", html)
             self.assertIn("System Specifications &amp; Architectural Matrix", html)
-            self.assertIn("documind-preview.svg", html)
+            self.assertIn("documind-preview.png", html)
             self.assertIn("expenses-tracker-preview.svg", html)
+            self.assertIn("ola-dashboard-preview.png", html)
+            self.assertIn("Ola Ride Bookings Dashboard", html)
 
     def test_css_references_hero_background_theme(self):
         """Verify style.css embeds hero-background-img.jpg as theme background."""
@@ -60,12 +62,12 @@ class TestPortfolioApp(unittest.TestCase):
         self.assertIn("hero-background-img.jpg", response.text)
 
     def test_projects_api_endpoint(self):
-        """Verify /api/projects returns both DocuMind and Expenses Tracker projects."""
+        """Verify /api/projects returns DocuMind, Expenses Tracker, and Ola Dashboard projects."""
         response = self.client.get("/api/projects")
         self.assertEqual(response.status_code, 200)
         data = response.json()
         self.assertTrue(data["success"])
-        self.assertEqual(data["count"], 2)
+        self.assertEqual(data["count"], 3)
 
         # DocuMind checks
         self.assertEqual(data["projects"][0]["id"], "documind")
@@ -78,6 +80,12 @@ class TestPortfolioApp(unittest.TestCase):
         self.assertEqual(data["projects"][1]["live_url"], "https://expenses-tracker-olive-chi.vercel.app")
         self.assertIn("Next.js 14 (App Router)", data["projects"][1]["tags"])
         self.assertIn("Recharts", data["projects"][1]["tags"])
+
+        # Ola-Dashboard checks
+        self.assertEqual(data["projects"][2]["id"], "ola-dashboard")
+        self.assertEqual(data["projects"][2]["github_url"], "https://github.com/shadow190202/Ola-Dashboard")
+        self.assertEqual(data["projects"][2]["live_url"], "/ola-dashboard")
+        self.assertIn("Power BI Desktop", data["projects"][2]["tags"])
 
     def test_contact_submission_success(self):
         """Verify contact form submission handles valid input."""
@@ -116,13 +124,17 @@ class TestPortfolioApp(unittest.TestCase):
         self.assertEqual(avatar_response.status_code, 200)
         self.assertEqual(avatar_response.headers["content-type"], "image/png")
 
-        documind_response = self.client.get("/assets/images/documind-preview.svg")
+        documind_response = self.client.get("/assets/images/documind-preview.png")
         self.assertEqual(documind_response.status_code, 200)
-        self.assertIn("image/svg", documind_response.headers["content-type"])
+        self.assertEqual(documind_response.headers["content-type"], "image/png")
 
         expenses_response = self.client.get("/assets/images/expenses-tracker-preview.svg")
         self.assertEqual(expenses_response.status_code, 200)
         self.assertIn("image/svg", expenses_response.headers["content-type"])
+
+        ola_response = self.client.get("/assets/images/ola-dashboard-preview.png")
+        self.assertEqual(ola_response.status_code, 200)
+        self.assertEqual(ola_response.headers["content-type"], "image/png")
 
     def test_user_theme_and_content_customizations(self):
         """Verify the user's custom requirements:
@@ -157,6 +169,15 @@ class TestPortfolioApp(unittest.TestCase):
         # 5. Scroll reveal and Titanium theme classes
         self.assertIn("reveal-on-scroll", html)
         self.assertIn("gradient-text-titanium", html)
+
+        # 6. CV Skills & Experience
+        self.assertIn("Data Analytics Intern", html)
+        self.assertIn("3Skill Training (3Skill Edtech Pvt. Ltd.)", html)
+        self.assertIn("ID-INTERN262688", html)
+        self.assertIn("Python Development Trainee", html)
+        self.assertIn("Microsoft Power BI (Power Query, DAX, PBIR)", html)
+        self.assertIn("Python (Pandas, NumPy, Matplotlib)", html)
+        self.assertIn("Microsoft Excel (Pivot Tables, XLOOKUP, Macros)", html)
 
     def test_preloader_curtain_and_contact_button_visibility(self):
         """Verify preloader curtain is integrated and Contact Me button has proper contrast."""
@@ -205,6 +226,123 @@ class TestPortfolioApp(unittest.TestCase):
         self.assertEqual(vercel_config["version"], 2)
         self.assertEqual(vercel_config["builds"][0]["src"], "api/index.py")
         self.assertEqual(vercel_config["builds"][0]["use"], "@vercel/python")
+
+    def test_ola_dashboard_interactive_route_and_api(self):
+        """Verify /ola-dashboard, embedded console on /projects (not home), and /api/ola-analytics."""
+        # 1. Home page stays compact and does NOT embed the full interactive console
+        home_resp = self.client.get("/")
+        self.assertEqual(home_resp.status_code, 200)
+        self.assertNotIn("data-ola-console", home_resp.text)
+        self.assertNotIn("ola-cube-data", home_resp.text)
+
+        # 2. Detailed /projects page embeds the interactive Ola console
+        projects_resp = self.client.get("/projects")
+        self.assertEqual(projects_resp.status_code, 200)
+        self.assertIn("data-ola-console", projects_resp.text)
+        self.assertIn("ola-cube-data", projects_resp.text)
+
+        # 3. Dedicated /ola-dashboard page renders all 5 report tabs without preloader
+        dash_resp = self.client.get("/ola-dashboard")
+        self.assertEqual(dash_resp.status_code, 200)
+        dash_html = dash_resp.text
+        self.assertIn("Ola Bengaluru Ride Bookings", dash_html)
+        self.assertIn('data-ola-tab="overall"', dash_html)
+        self.assertIn('data-ola-tab="vehicle"', dash_html)
+        self.assertIn('data-ola-tab="revenue"', dash_html)
+        self.assertIn('data-ola-tab="cancellation"', dash_html)
+        self.assertIn('data-ola-tab="ratings"', dash_html)
+        self.assertNotIn("preloader-curtain", dash_html)
+
+        # 3. Full analytics API returns exact 100,000-row aggregates
+        api_resp = self.client.get("/api/ola-analytics")
+        self.assertEqual(api_resp.status_code, 200)
+        analytics = api_resp.json()["analytics"]
+        self.assertEqual(analytics["kpis"]["total_bookings"], 100000)
+        self.assertEqual(analytics["kpis"]["successful_bookings"], 62000)
+        self.assertEqual(len(analytics["daily"]), 31)
+        self.assertEqual(len(analytics["vehicles"]), 7)
+
+        # 4. Filtered analytics API respects date range & vehicle filter
+        filtered_resp = self.client.get("/api/ola-analytics?start_date=2026-10-01&end_date=2026-10-10&vehicle_type=Auto")
+        self.assertEqual(filtered_resp.status_code, 200)
+        filtered = filtered_resp.json()["analytics"]
+        self.assertEqual(len(filtered["daily"]), 10)
+        self.assertEqual(filtered["filters"]["vehicle_type"], "Auto")
+        self.assertGreater(filtered["kpis"]["total_bookings"], 0)
+        self.assertLess(filtered["kpis"]["total_bookings"], 100000)
+
+    def test_motion_radial_navigation_menu(self):
+        """Verify the Motion-style radial navigation hub and 6 satellites render across pages."""
+        for route in ("/", "/projects", "/ola-dashboard"):
+            resp = self.client.get(route)
+            self.assertEqual(resp.status_code, 200)
+            html = resp.text
+            self.assertIn("radial-nav-fab", html)
+            self.assertIn("radial-nav-overlay", html)
+            self.assertIn("data-radial-item", html)
+            self.assertIn('data-angle="-150"', html)
+            self.assertIn('data-angle="-90"', html)
+            self.assertIn('data-angle="-30"', html)
+            self.assertIn('data-angle="30"', html)
+            self.assertIn('data-angle="90"', html)
+            self.assertIn('data-angle="150"', html)
+
+        css_resp = self.client.get("/static/css/style.css")
+        self.assertEqual(css_resp.status_code, 200)
+        self.assertIn(".radial-hub-fab", css_resp.text)
+        self.assertIn(".radial-item", css_resp.text)
+
+        js_resp = self.client.get("/static/js/main.js")
+        self.assertEqual(js_resp.status_code, 200)
+        self.assertIn("initRadialMenu", js_resp.text)
+
+    def test_motion_custom_content_cursor(self):
+        """Verify Motion-style custom content cursor DOM, CSS states, and data-cursor targets."""
+        for route in ("/", "/projects", "/ola-dashboard"):
+            resp = self.client.get(route)
+            self.assertEqual(resp.status_code, 200)
+            html = resp.text
+            self.assertIn('id="custom-cursor"', html)
+            self.assertIn('id="custom-cursor-content"', html)
+            self.assertIn("data-cursor=", html)
+
+        home_html = self.client.get("/").text
+        self.assertIn('data-cursor="Explore Ola BI"', home_html)
+        self.assertIn('data-cursor="View DocuMind"', home_html)
+        self.assertIn('data-cursor="Shreyansh Sahu"', home_html)
+
+        css_resp = self.client.get("/static/css/style.css")
+        self.assertEqual(css_resp.status_code, 200)
+        self.assertIn(".custom-cursor.is-pill", css_resp.text)
+        self.assertIn("@media (hover: hover) and (pointer: fine)", css_resp.text)
+
+        js_resp = self.client.get("/static/js/main.js")
+        self.assertEqual(js_resp.status_code, 200)
+        self.assertIn("initCustomCursor", js_resp.text)
+
+    def test_motion_curtains_route_and_scoped_transitions(self):
+        """Verify Motion Curtains engine, CSS hooks, and page integration."""
+        for route in ("/", "/projects", "/ola-dashboard"):
+            resp = self.client.get(route)
+            self.assertEqual(resp.status_code, 200)
+            html = resp.text
+            self.assertIn("/static/js/curtains.js", html)
+            self.assertIn("motion_curtain_pending", html)
+
+        curtains_js = self.client.get("/static/js/curtains.js")
+        self.assertEqual(curtains_js.status_code, 200)
+        for sym in ("MotionCurtains", "staggerWipe", "shutter", "blinds", "doors", "iris", "clipWipe"):
+            self.assertIn(sym, curtains_js.text)
+
+        css_resp = self.client.get("/static/css/style.css")
+        self.assertEqual(css_resp.status_code, 200)
+        self.assertIn(".motion-curtains", css_resp.text)
+        self.assertIn(".motion-curtain", css_resp.text)
+        self.assertIn("motion-curtain-arriving", css_resp.text)
+
+        main_js = self.client.get("/static/js/main.js")
+        self.assertEqual(main_js.status_code, 200)
+        self.assertIn("initCurtainTransitions", main_js.text)
 
 
 if __name__ == "__main__":

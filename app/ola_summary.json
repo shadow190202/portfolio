@@ -1,0 +1,3926 @@
+{
+  "daily": {
+    "2026-10-01": {
+      "date": "2026-10-01",
+      "total": 3245,
+      "success": 2029,
+      "driver_cancel": 571,
+      "customer_cancel": 325,
+      "driver_not_found": 320,
+      "value": 515398.0,
+      "distance": 20603.1,
+      "dist_count": 2029,
+      "drv_rat_sum": 8811.8,
+      "drv_rat_cnt": 2029,
+      "cust_rat_sum": 8918.6,
+      "cust_rat_cnt": 2029,
+      "vehicles": {
+        "Auto": {
+          "total": 694,
+          "success": 451,
+          "value": 91761.0,
+          "distance": 4480.7,
+          "drv_rat": 1960.0,
+          "drv_cnt": 451,
+          "cust_rat": 1992.0,
+          "cust_cnt": 451
+        },
+        "Prime Plus": {
+          "total": 424,
+          "success": 258,
+          "value": 92116.0,
+          "distance": 2454.6,
+          "drv_rat": 1117.4,
+          "drv_cnt": 258,
+          "cust_rat": 1138.3,
+          "cust_cnt": 258
+        },
+        "Mini": {
+          "total": 571,
+          "success": 340,
+          "value": 85816.0,
+          "distance": 3543.3,
+          "drv_rat": 1482.2,
+          "drv_cnt": 340,
+          "cust_rat": 1482.0,
+          "cust_cnt": 340
+        },
+        "Prime SUV": {
+          "total": 282,
+          "success": 172,
+          "value": 80880.0,
+          "distance": 1795.4,
+          "drv_rat": 738.7,
+          "drv_cnt": 172,
+          "cust_rat": 757.2,
+          "cust_cnt": 172
+        },
+        "Bike": {
+          "total": 457,
+          "success": 294,
+          "value": 34887.0,
+          "distance": 3043.1,
+          "drv_rat": 1280.2,
+          "drv_cnt": 294,
+          "cust_rat": 1302.7,
+          "cust_cnt": 294
+        },
+        "Prime Sedan": {
+          "total": 566,
+          "success": 366,
+          "value": 114990.0,
+          "distance": 3768.3,
+          "drv_rat": 1590.9,
+          "drv_cnt": 366,
+          "cust_rat": 1595.5,
+          "cust_cnt": 366
+        },
+        "eBike": {
+          "total": 251,
+          "success": 148,
+          "value": 14948.0,
+          "distance": 1517.7,
+          "drv_rat": 642.4,
+          "drv_cnt": 148,
+          "cust_rat": 650.9,
+          "cust_cnt": 148
+        }
+      },
+      "payments": {
+        "Ola Money": {
+          "count": 132,
+          "value": 31812.0
+        },
+        "UPI": {
+          "count": 935,
+          "value": 245001.0
+        },
+        "Credit Card": {
+          "count": 200,
+          "value": 52248.0
+        },
+        "Cash": {
+          "count": 601,
+          "value": 146721.0
+        },
+        "Debit Card": {
+          "count": 161,
+          "value": 39616.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 206,
+        "Customer related issue": 164,
+        "The customer was coughing/sick": 95,
+        "More than permitted people in there": 106
+      },
+      "cust_reasons": {
+        "Driver is not moving towards pickup location": 89,
+        "Change of plans": 69,
+        "Wrong Address": 58,
+        "AC is not working": 43,
+        "Driver asked to cancel": 66
+      }
+    },
+    "2026-10-02": {
+      "date": "2026-10-02",
+      "total": 3208,
+      "success": 1951,
+      "driver_cancel": 586,
+      "customer_cancel": 360,
+      "driver_not_found": 311,
+      "value": 498169.0,
+      "distance": 19884.9,
+      "dist_count": 1951,
+      "drv_rat_sum": 8421.8,
+      "drv_rat_cnt": 1951,
+      "cust_rat_sum": 8590.5,
+      "cust_rat_cnt": 1951,
+      "vehicles": {
+        "Auto": {
+          "total": 675,
+          "success": 405,
+          "value": 83278.0,
+          "distance": 4134.1,
+          "drv_rat": 1746.9,
+          "drv_cnt": 405,
+          "cust_rat": 1795.8,
+          "cust_cnt": 405
+        },
+        "eBike": {
+          "total": 270,
+          "success": 156,
+          "value": 14925.0,
+          "distance": 1517.1,
+          "drv_rat": 668.8,
+          "drv_cnt": 156,
+          "cust_rat": 692.4,
+          "cust_cnt": 156
+        },
+        "Prime Sedan": {
+          "total": 512,
+          "success": 327,
+          "value": 106122.0,
+          "distance": 3494.7,
+          "drv_rat": 1428.5,
+          "drv_cnt": 327,
+          "cust_rat": 1438.1,
+          "cust_cnt": 327
+        },
+        "Prime Plus": {
+          "total": 434,
+          "success": 263,
+          "value": 95720.0,
+          "distance": 2575.5,
+          "drv_rat": 1130.8,
+          "drv_cnt": 263,
+          "cust_rat": 1156.2,
+          "cust_cnt": 263
+        },
+        "Bike": {
+          "total": 444,
+          "success": 272,
+          "value": 32758.0,
+          "distance": 2832.4,
+          "drv_rat": 1186.1,
+          "drv_cnt": 272,
+          "cust_rat": 1196.8,
+          "cust_cnt": 272
+        },
+        "Mini": {
+          "total": 590,
+          "success": 357,
+          "value": 85376.0,
+          "distance": 3538.3,
+          "drv_rat": 1526.9,
+          "drv_cnt": 357,
+          "cust_rat": 1564.7,
+          "cust_cnt": 357
+        },
+        "Prime SUV": {
+          "total": 283,
+          "success": 171,
+          "value": 79990.0,
+          "distance": 1792.8,
+          "drv_rat": 733.8,
+          "drv_cnt": 171,
+          "cust_rat": 746.5,
+          "cust_cnt": 171
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 866,
+          "value": 223905.0
+        },
+        "Credit Card": {
+          "count": 205,
+          "value": 48904.0
+        },
+        "Ola Money": {
+          "count": 162,
+          "value": 36736.0
+        },
+        "Debit Card": {
+          "count": 170,
+          "value": 50561.0
+        },
+        "Cash": {
+          "count": 548,
+          "value": 138063.0
+        }
+      },
+      "drv_reasons": {
+        "The customer was coughing/sick": 96,
+        "Personal & Car related issues": 190,
+        "More than permitted people in there": 128,
+        "Customer related issue": 172
+      },
+      "cust_reasons": {
+        "Wrong Address": 64,
+        "Driver is not moving towards pickup location": 101,
+        "Change of plans": 75,
+        "AC is not working": 36,
+        "Driver asked to cancel": 84
+      }
+    },
+    "2026-10-03": {
+      "date": "2026-10-03",
+      "total": 3204,
+      "success": 1975,
+      "driver_cancel": 601,
+      "customer_cancel": 327,
+      "driver_not_found": 301,
+      "value": 496892.0,
+      "distance": 19954.5,
+      "dist_count": 1975,
+      "drv_rat_sum": 8574.9,
+      "drv_rat_cnt": 1975,
+      "cust_rat_sum": 8628.0,
+      "cust_rat_cnt": 1975,
+      "vehicles": {
+        "Bike": {
+          "total": 429,
+          "success": 260,
+          "value": 30586.0,
+          "distance": 2701.2,
+          "drv_rat": 1138.6,
+          "drv_cnt": 260,
+          "cust_rat": 1140.1,
+          "cust_cnt": 260
+        },
+        "Mini": {
+          "total": 552,
+          "success": 341,
+          "value": 83218.0,
+          "distance": 3420.2,
+          "drv_rat": 1482.7,
+          "drv_cnt": 341,
+          "cust_rat": 1482.3,
+          "cust_cnt": 341
+        },
+        "Prime SUV": {
+          "total": 309,
+          "success": 185,
+          "value": 83111.0,
+          "distance": 1847.0,
+          "drv_rat": 804.5,
+          "drv_cnt": 185,
+          "cust_rat": 807.2,
+          "cust_cnt": 185
+        },
+        "Auto": {
+          "total": 708,
+          "success": 445,
+          "value": 86622.0,
+          "distance": 4262.7,
+          "drv_rat": 1922.4,
+          "drv_cnt": 445,
+          "cust_rat": 1942.8,
+          "cust_cnt": 445
+        },
+        "eBike": {
+          "total": 279,
+          "success": 175,
+          "value": 17365.0,
+          "distance": 1794.3,
+          "drv_rat": 763.1,
+          "drv_cnt": 175,
+          "cust_rat": 761.9,
+          "cust_cnt": 175
+        },
+        "Prime Plus": {
+          "total": 419,
+          "success": 260,
+          "value": 99401.0,
+          "distance": 2693.4,
+          "drv_rat": 1135.7,
+          "drv_cnt": 260,
+          "cust_rat": 1137.4,
+          "cust_cnt": 260
+        },
+        "Prime Sedan": {
+          "total": 508,
+          "success": 309,
+          "value": 96589.0,
+          "distance": 3235.7,
+          "drv_rat": 1327.9,
+          "drv_cnt": 309,
+          "cust_rat": 1356.3,
+          "cust_cnt": 309
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 889,
+          "value": 225704.0
+        },
+        "Credit Card": {
+          "count": 200,
+          "value": 47910.0
+        },
+        "Ola Money": {
+          "count": 141,
+          "value": 34283.0
+        },
+        "Cash": {
+          "count": 588,
+          "value": 149691.0
+        },
+        "Debit Card": {
+          "count": 157,
+          "value": 39304.0
+        }
+      },
+      "drv_reasons": {
+        "The customer was coughing/sick": 106,
+        "Personal & Car related issues": 219,
+        "More than permitted people in there": 119,
+        "Customer related issue": 157
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 86,
+        "Wrong Address": 60,
+        "Driver is not moving towards pickup location": 67,
+        "AC is not working": 31,
+        "Change of plans": 83
+      }
+    },
+    "2026-10-04": {
+      "date": "2026-10-04",
+      "total": 3317,
+      "success": 2028,
+      "driver_cancel": 616,
+      "customer_cancel": 327,
+      "driver_not_found": 346,
+      "value": 515039.0,
+      "distance": 20131.5,
+      "dist_count": 2028,
+      "drv_rat_sum": 8798.8,
+      "drv_rat_cnt": 2028,
+      "cust_rat_sum": 8892.3,
+      "cust_rat_cnt": 2028,
+      "vehicles": {
+        "Mini": {
+          "total": 604,
+          "success": 370,
+          "value": 92397.0,
+          "distance": 3793.7,
+          "drv_rat": 1610.3,
+          "drv_cnt": 370,
+          "cust_rat": 1624.8,
+          "cust_cnt": 370
+        },
+        "eBike": {
+          "total": 279,
+          "success": 149,
+          "value": 14282.0,
+          "distance": 1439.9,
+          "drv_rat": 647.6,
+          "drv_cnt": 149,
+          "cust_rat": 650.2,
+          "cust_cnt": 149
+        },
+        "Prime SUV": {
+          "total": 291,
+          "success": 177,
+          "value": 78001.0,
+          "distance": 1680.0,
+          "drv_rat": 764.0,
+          "drv_cnt": 177,
+          "cust_rat": 777.9,
+          "cust_cnt": 177
+        },
+        "Prime Plus": {
+          "total": 441,
+          "success": 275,
+          "value": 104596.0,
+          "distance": 2787.1,
+          "drv_rat": 1198.8,
+          "drv_cnt": 275,
+          "cust_rat": 1202.3,
+          "cust_cnt": 275
+        },
+        "Auto": {
+          "total": 723,
+          "success": 454,
+          "value": 91906.0,
+          "distance": 4526.2,
+          "drv_rat": 1966.8,
+          "drv_cnt": 454,
+          "cust_rat": 1990.8,
+          "cust_cnt": 454
+        },
+        "Prime Sedan": {
+          "total": 547,
+          "success": 339,
+          "value": 103490.0,
+          "distance": 3330.0,
+          "drv_rat": 1470.4,
+          "drv_cnt": 339,
+          "cust_rat": 1481.6,
+          "cust_cnt": 339
+        },
+        "Bike": {
+          "total": 432,
+          "success": 264,
+          "value": 30367.0,
+          "distance": 2574.6,
+          "drv_rat": 1140.9,
+          "drv_cnt": 264,
+          "cust_rat": 1164.7,
+          "cust_cnt": 264
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 654,
+          "value": 165553.0
+        },
+        "UPI": {
+          "count": 863,
+          "value": 220408.0
+        },
+        "Credit Card": {
+          "count": 194,
+          "value": 49160.0
+        },
+        "Debit Card": {
+          "count": 177,
+          "value": 43368.0
+        },
+        "Ola Money": {
+          "count": 140,
+          "value": 36550.0
+        }
+      },
+      "drv_reasons": {
+        "More than permitted people in there": 115,
+        "Customer related issue": 168,
+        "Personal & Car related issues": 218,
+        "The customer was coughing/sick": 115
+      },
+      "cust_reasons": {
+        "Wrong Address": 63,
+        "Change of plans": 72,
+        "Driver asked to cancel": 72,
+        "AC is not working": 36,
+        "Driver is not moving towards pickup location": 84
+      }
+    },
+    "2026-10-05": {
+      "date": "2026-10-05",
+      "total": 3164,
+      "success": 2033,
+      "driver_cancel": 532,
+      "customer_cancel": 295,
+      "driver_not_found": 304,
+      "value": 504613.0,
+      "distance": 20079.6,
+      "dist_count": 2033,
+      "drv_rat_sum": 8815.3,
+      "drv_rat_cnt": 2033,
+      "cust_rat_sum": 8904.0,
+      "cust_rat_cnt": 2033,
+      "vehicles": {
+        "Bike": {
+          "total": 451,
+          "success": 277,
+          "value": 32542.0,
+          "distance": 2764.5,
+          "drv_rat": 1192.4,
+          "drv_cnt": 277,
+          "cust_rat": 1219.3,
+          "cust_cnt": 277
+        },
+        "Mini": {
+          "total": 595,
+          "success": 387,
+          "value": 86178.0,
+          "distance": 3507.7,
+          "drv_rat": 1685.9,
+          "drv_cnt": 387,
+          "cust_rat": 1697.4,
+          "cust_cnt": 387
+        },
+        "Auto": {
+          "total": 724,
+          "success": 473,
+          "value": 101868.0,
+          "distance": 5001.6,
+          "drv_rat": 2049.6,
+          "drv_cnt": 473,
+          "cust_rat": 2071.7,
+          "cust_cnt": 473
+        },
+        "Prime SUV": {
+          "total": 286,
+          "success": 190,
+          "value": 88011.0,
+          "distance": 1887.1,
+          "drv_rat": 825.4,
+          "drv_cnt": 190,
+          "cust_rat": 835.0,
+          "cust_cnt": 190
+        },
+        "eBike": {
+          "total": 245,
+          "success": 151,
+          "value": 14327.0,
+          "distance": 1439.7,
+          "drv_rat": 657.8,
+          "drv_cnt": 151,
+          "cust_rat": 651.8,
+          "cust_cnt": 151
+        },
+        "Prime Plus": {
+          "total": 379,
+          "success": 237,
+          "value": 85144.0,
+          "distance": 2300.2,
+          "drv_rat": 1028.1,
+          "drv_cnt": 237,
+          "cust_rat": 1040.5,
+          "cust_cnt": 237
+        },
+        "Prime Sedan": {
+          "total": 484,
+          "success": 318,
+          "value": 96543.0,
+          "distance": 3178.8,
+          "drv_rat": 1376.1,
+          "drv_cnt": 318,
+          "cust_rat": 1388.3,
+          "cust_cnt": 318
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 937,
+          "value": 235840.0
+        },
+        "Cash": {
+          "count": 588,
+          "value": 147235.0
+        },
+        "Credit Card": {
+          "count": 226,
+          "value": 56016.0
+        },
+        "Ola Money": {
+          "count": 125,
+          "value": 30847.0
+        },
+        "Debit Card": {
+          "count": 157,
+          "value": 34675.0
+        }
+      },
+      "drv_reasons": {
+        "More than permitted people in there": 103,
+        "Customer related issue": 140,
+        "Personal & Car related issues": 207,
+        "The customer was coughing/sick": 82
+      },
+      "cust_reasons": {
+        "Change of plans": 64,
+        "Driver is not moving towards pickup location": 84,
+        "Driver asked to cancel": 68,
+        "AC is not working": 31,
+        "Wrong Address": 48
+      }
+    },
+    "2026-10-06": {
+      "date": "2026-10-06",
+      "total": 3223,
+      "success": 1948,
+      "driver_cancel": 629,
+      "customer_cancel": 322,
+      "driver_not_found": 324,
+      "value": 494322.0,
+      "distance": 19858.0,
+      "dist_count": 1948,
+      "drv_rat_sum": 8441.4,
+      "drv_rat_cnt": 1948,
+      "cust_rat_sum": 8536.2,
+      "cust_rat_cnt": 1948,
+      "vehicles": {
+        "Mini": {
+          "total": 583,
+          "success": 342,
+          "value": 86066.0,
+          "distance": 3625.2,
+          "drv_rat": 1481.1,
+          "drv_cnt": 342,
+          "cust_rat": 1508.4,
+          "cust_cnt": 342
+        },
+        "Prime Plus": {
+          "total": 474,
+          "success": 298,
+          "value": 113979.0,
+          "distance": 3145.0,
+          "drv_rat": 1300.3,
+          "drv_cnt": 298,
+          "cust_rat": 1307.9,
+          "cust_cnt": 298
+        },
+        "Prime Sedan": {
+          "total": 525,
+          "success": 316,
+          "value": 97497.0,
+          "distance": 3175.1,
+          "drv_rat": 1372.7,
+          "drv_cnt": 316,
+          "cust_rat": 1377.7,
+          "cust_cnt": 316
+        },
+        "Prime SUV": {
+          "total": 267,
+          "success": 159,
+          "value": 67649.0,
+          "distance": 1451.4,
+          "drv_rat": 688.2,
+          "drv_cnt": 159,
+          "cust_rat": 690.6,
+          "cust_cnt": 159
+        },
+        "Bike": {
+          "total": 476,
+          "success": 297,
+          "value": 32421.0,
+          "distance": 2859.2,
+          "drv_rat": 1284.8,
+          "drv_cnt": 297,
+          "cust_rat": 1299.2,
+          "cust_cnt": 297
+        },
+        "eBike": {
+          "total": 234,
+          "success": 133,
+          "value": 14814.0,
+          "distance": 1499.2,
+          "drv_rat": 566.8,
+          "drv_cnt": 133,
+          "cust_rat": 573.2,
+          "cust_cnt": 133
+        },
+        "Auto": {
+          "total": 664,
+          "success": 403,
+          "value": 81896.0,
+          "distance": 4102.9,
+          "drv_rat": 1747.5,
+          "drv_cnt": 403,
+          "cust_rat": 1779.2,
+          "cust_cnt": 403
+        }
+      },
+      "payments": {
+        "Ola Money": {
+          "count": 130,
+          "value": 35913.0
+        },
+        "Cash": {
+          "count": 589,
+          "value": 141346.0
+        },
+        "Debit Card": {
+          "count": 153,
+          "value": 40712.0
+        },
+        "UPI": {
+          "count": 870,
+          "value": 220850.0
+        },
+        "Credit Card": {
+          "count": 206,
+          "value": 55501.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 186,
+        "More than permitted people in there": 122,
+        "The customer was coughing/sick": 102,
+        "Personal & Car related issues": 219
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 87,
+        "AC is not working": 30,
+        "Driver is not moving towards pickup location": 81,
+        "Change of plans": 69,
+        "Wrong Address": 55
+      }
+    },
+    "2026-10-07": {
+      "date": "2026-10-07",
+      "total": 3216,
+      "success": 1975,
+      "driver_cancel": 597,
+      "customer_cancel": 330,
+      "driver_not_found": 314,
+      "value": 495049.0,
+      "distance": 19520.6,
+      "dist_count": 1975,
+      "drv_rat_sum": 8587.8,
+      "drv_rat_cnt": 1975,
+      "cust_rat_sum": 8668.1,
+      "cust_rat_cnt": 1975,
+      "vehicles": {
+        "Bike": {
+          "total": 451,
+          "success": 278,
+          "value": 30764.0,
+          "distance": 2677.2,
+          "drv_rat": 1199.5,
+          "drv_cnt": 278,
+          "cust_rat": 1222.0,
+          "cust_cnt": 278
+        },
+        "Auto": {
+          "total": 700,
+          "success": 420,
+          "value": 83271.0,
+          "distance": 4080.5,
+          "drv_rat": 1818.0,
+          "drv_cnt": 420,
+          "cust_rat": 1840.9,
+          "cust_cnt": 420
+        },
+        "Prime SUV": {
+          "total": 278,
+          "success": 174,
+          "value": 77736.0,
+          "distance": 1718.2,
+          "drv_rat": 754.1,
+          "drv_cnt": 174,
+          "cust_rat": 759.7,
+          "cust_cnt": 174
+        },
+        "Prime Sedan": {
+          "total": 525,
+          "success": 341,
+          "value": 103785.0,
+          "distance": 3386.1,
+          "drv_rat": 1482.8,
+          "drv_cnt": 341,
+          "cust_rat": 1508.8,
+          "cust_cnt": 341
+        },
+        "Prime Plus": {
+          "total": 430,
+          "success": 266,
+          "value": 100184.0,
+          "distance": 2709.9,
+          "drv_rat": 1164.5,
+          "drv_cnt": 266,
+          "cust_rat": 1159.8,
+          "cust_cnt": 266
+        },
+        "eBike": {
+          "total": 238,
+          "success": 148,
+          "value": 15089.0,
+          "distance": 1517.4,
+          "drv_rat": 651.0,
+          "drv_cnt": 148,
+          "cust_rat": 650.2,
+          "cust_cnt": 148
+        },
+        "Mini": {
+          "total": 594,
+          "success": 348,
+          "value": 84220.0,
+          "distance": 3431.3,
+          "drv_rat": 1517.9,
+          "drv_cnt": 348,
+          "cust_rat": 1526.7,
+          "cust_cnt": 348
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 890,
+          "value": 216675.0
+        },
+        "Cash": {
+          "count": 603,
+          "value": 152271.0
+        },
+        "Ola Money": {
+          "count": 147,
+          "value": 40217.0
+        },
+        "Credit Card": {
+          "count": 188,
+          "value": 48739.0
+        },
+        "Debit Card": {
+          "count": 147,
+          "value": 37147.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 221,
+        "More than permitted people in there": 119,
+        "The customer was coughing/sick": 84,
+        "Customer related issue": 173
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 73,
+        "AC is not working": 39,
+        "Driver is not moving towards pickup location": 90,
+        "Wrong Address": 57,
+        "Change of plans": 71
+      }
+    },
+    "2026-10-08": {
+      "date": "2026-10-08",
+      "total": 3241,
+      "success": 2047,
+      "driver_cancel": 572,
+      "customer_cancel": 316,
+      "driver_not_found": 306,
+      "value": 517156.0,
+      "distance": 20640.8,
+      "dist_count": 2047,
+      "drv_rat_sum": 8877.8,
+      "drv_rat_cnt": 2047,
+      "cust_rat_sum": 8967.0,
+      "cust_rat_cnt": 2047,
+      "vehicles": {
+        "Mini": {
+          "total": 561,
+          "success": 348,
+          "value": 84697.0,
+          "distance": 3570.7,
+          "drv_rat": 1489.5,
+          "drv_cnt": 348,
+          "cust_rat": 1534.1,
+          "cust_cnt": 348
+        },
+        "Prime SUV": {
+          "total": 280,
+          "success": 183,
+          "value": 88573.0,
+          "distance": 1996.8,
+          "drv_rat": 798.2,
+          "drv_cnt": 183,
+          "cust_rat": 794.8,
+          "cust_cnt": 183
+        },
+        "eBike": {
+          "total": 252,
+          "success": 149,
+          "value": 14858.0,
+          "distance": 1560.0,
+          "drv_rat": 641.3,
+          "drv_cnt": 149,
+          "cust_rat": 644.5,
+          "cust_cnt": 149
+        },
+        "Prime Plus": {
+          "total": 451,
+          "success": 286,
+          "value": 103296.0,
+          "distance": 2769.5,
+          "drv_rat": 1240.0,
+          "drv_cnt": 286,
+          "cust_rat": 1257.7,
+          "cust_cnt": 286
+        },
+        "Prime Sedan": {
+          "total": 519,
+          "success": 311,
+          "value": 96033.0,
+          "distance": 3094.5,
+          "drv_rat": 1355.8,
+          "drv_cnt": 311,
+          "cust_rat": 1360.4,
+          "cust_cnt": 311
+        },
+        "Auto": {
+          "total": 716,
+          "success": 469,
+          "value": 95769.0,
+          "distance": 4658.1,
+          "drv_rat": 2046.7,
+          "drv_cnt": 469,
+          "cust_rat": 2051.6,
+          "cust_cnt": 469
+        },
+        "Bike": {
+          "total": 462,
+          "success": 301,
+          "value": 33930.0,
+          "distance": 2991.2,
+          "drv_rat": 1306.3,
+          "drv_cnt": 301,
+          "cust_rat": 1323.9,
+          "cust_cnt": 301
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 609,
+          "value": 153620.0
+        },
+        "UPI": {
+          "count": 927,
+          "value": 234757.0
+        },
+        "Credit Card": {
+          "count": 198,
+          "value": 49742.0
+        },
+        "Ola Money": {
+          "count": 149,
+          "value": 37268.0
+        },
+        "Debit Card": {
+          "count": 164,
+          "value": 41769.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 170,
+        "More than permitted people in there": 112,
+        "Personal & Car related issues": 199,
+        "The customer was coughing/sick": 91
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 80,
+        "Driver is not moving towards pickup location": 73,
+        "Change of plans": 74,
+        "AC is not working": 31,
+        "Wrong Address": 58
+      }
+    },
+    "2026-10-09": {
+      "date": "2026-10-09",
+      "total": 3217,
+      "success": 2031,
+      "driver_cancel": 559,
+      "customer_cancel": 330,
+      "driver_not_found": 297,
+      "value": 518228.0,
+      "distance": 20628.8,
+      "dist_count": 2031,
+      "drv_rat_sum": 8819.5,
+      "drv_rat_cnt": 2031,
+      "cust_rat_sum": 8897.7,
+      "cust_rat_cnt": 2031,
+      "vehicles": {
+        "Mini": {
+          "total": 547,
+          "success": 355,
+          "value": 87029.0,
+          "distance": 3516.9,
+          "drv_rat": 1535.8,
+          "drv_cnt": 355,
+          "cust_rat": 1559.6,
+          "cust_cnt": 355
+        },
+        "Auto": {
+          "total": 691,
+          "success": 452,
+          "value": 93245.0,
+          "distance": 4561.4,
+          "drv_rat": 1962.5,
+          "drv_cnt": 452,
+          "cust_rat": 1990.4,
+          "cust_cnt": 452
+        },
+        "eBike": {
+          "total": 261,
+          "success": 167,
+          "value": 17215.0,
+          "distance": 1754.5,
+          "drv_rat": 728.8,
+          "drv_cnt": 167,
+          "cust_rat": 727.4,
+          "cust_cnt": 167
+        },
+        "Bike": {
+          "total": 460,
+          "success": 268,
+          "value": 32409.0,
+          "distance": 2784.3,
+          "drv_rat": 1167.8,
+          "drv_cnt": 268,
+          "cust_rat": 1178.6,
+          "cust_cnt": 268
+        },
+        "Prime Plus": {
+          "total": 434,
+          "success": 276,
+          "value": 101902.0,
+          "distance": 2726.9,
+          "drv_rat": 1201.1,
+          "drv_cnt": 276,
+          "cust_rat": 1206.6,
+          "cust_cnt": 276
+        },
+        "Prime SUV": {
+          "total": 277,
+          "success": 176,
+          "value": 78614.0,
+          "distance": 1706.9,
+          "drv_rat": 762.2,
+          "drv_cnt": 176,
+          "cust_rat": 768.3,
+          "cust_cnt": 176
+        },
+        "Prime Sedan": {
+          "total": 547,
+          "success": 337,
+          "value": 107814.0,
+          "distance": 3577.9,
+          "drv_rat": 1461.3,
+          "drv_cnt": 337,
+          "cust_rat": 1466.8,
+          "cust_cnt": 337
+        }
+      },
+      "payments": {
+        "Debit Card": {
+          "count": 154,
+          "value": 37777.0
+        },
+        "Cash": {
+          "count": 632,
+          "value": 153145.0
+        },
+        "UPI": {
+          "count": 892,
+          "value": 238453.0
+        },
+        "Credit Card": {
+          "count": 207,
+          "value": 52331.0
+        },
+        "Ola Money": {
+          "count": 146,
+          "value": 36522.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 148,
+        "More than permitted people in there": 111,
+        "The customer was coughing/sick": 98,
+        "Personal & Car related issues": 202
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 80,
+        "Driver is not moving towards pickup location": 98,
+        "Wrong Address": 40,
+        "AC is not working": 26,
+        "Change of plans": 86
+      }
+    },
+    "2026-10-10": {
+      "date": "2026-10-10",
+      "total": 3294,
+      "success": 2042,
+      "driver_cancel": 599,
+      "customer_cancel": 303,
+      "driver_not_found": 350,
+      "value": 518744.0,
+      "distance": 20567.7,
+      "dist_count": 2042,
+      "drv_rat_sum": 8848.1,
+      "drv_rat_cnt": 2042,
+      "cust_rat_sum": 8966.5,
+      "cust_rat_cnt": 2042,
+      "vehicles": {
+        "Mini": {
+          "total": 589,
+          "success": 363,
+          "value": 86329.0,
+          "distance": 3484.8,
+          "drv_rat": 1578.8,
+          "drv_cnt": 363,
+          "cust_rat": 1607.2,
+          "cust_cnt": 363
+        },
+        "Auto": {
+          "total": 741,
+          "success": 452,
+          "value": 94257.0,
+          "distance": 4667.8,
+          "drv_rat": 1960.3,
+          "drv_cnt": 452,
+          "cust_rat": 1981.7,
+          "cust_cnt": 452
+        },
+        "Prime Plus": {
+          "total": 380,
+          "success": 228,
+          "value": 83119.0,
+          "distance": 2231.9,
+          "drv_rat": 988.1,
+          "drv_cnt": 228,
+          "cust_rat": 996.4,
+          "cust_cnt": 228
+        },
+        "Prime SUV": {
+          "total": 292,
+          "success": 180,
+          "value": 87859.0,
+          "distance": 1971.5,
+          "drv_rat": 777.3,
+          "drv_cnt": 180,
+          "cust_rat": 785.6,
+          "cust_cnt": 180
+        },
+        "eBike": {
+          "total": 258,
+          "success": 154,
+          "value": 15246.0,
+          "distance": 1558.5,
+          "drv_rat": 675.7,
+          "drv_cnt": 154,
+          "cust_rat": 681.2,
+          "cust_cnt": 154
+        },
+        "Prime Sedan": {
+          "total": 577,
+          "success": 377,
+          "value": 119695.0,
+          "distance": 3879.5,
+          "drv_rat": 1630.0,
+          "drv_cnt": 377,
+          "cust_rat": 1659.7,
+          "cust_cnt": 377
+        },
+        "Bike": {
+          "total": 457,
+          "success": 288,
+          "value": 32239.0,
+          "distance": 2773.7,
+          "drv_rat": 1237.9,
+          "drv_cnt": 288,
+          "cust_rat": 1254.7,
+          "cust_cnt": 288
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 623,
+          "value": 159876.0
+        },
+        "UPI": {
+          "count": 890,
+          "value": 228258.0
+        },
+        "Debit Card": {
+          "count": 163,
+          "value": 43122.0
+        },
+        "Ola Money": {
+          "count": 146,
+          "value": 33696.0
+        },
+        "Credit Card": {
+          "count": 220,
+          "value": 53792.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 215,
+        "Customer related issue": 159,
+        "More than permitted people in there": 113,
+        "The customer was coughing/sick": 112
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 75,
+        "Change of plans": 65,
+        "Driver is not moving towards pickup location": 85,
+        "Wrong Address": 43,
+        "AC is not working": 35
+      }
+    },
+    "2026-10-11": {
+      "date": "2026-10-11",
+      "total": 3287,
+      "success": 2062,
+      "driver_cancel": 580,
+      "customer_cancel": 347,
+      "driver_not_found": 298,
+      "value": 518625.0,
+      "distance": 20786.3,
+      "dist_count": 2062,
+      "drv_rat_sum": 8958.3,
+      "drv_rat_cnt": 2062,
+      "cust_rat_sum": 9062.1,
+      "cust_rat_cnt": 2062,
+      "vehicles": {
+        "Prime Sedan": {
+          "total": 483,
+          "success": 306,
+          "value": 93268.0,
+          "distance": 3121.2,
+          "drv_rat": 1336.3,
+          "drv_cnt": 306,
+          "cust_rat": 1338.5,
+          "cust_cnt": 306
+        },
+        "Mini": {
+          "total": 607,
+          "success": 384,
+          "value": 93889.0,
+          "distance": 3822.9,
+          "drv_rat": 1666.0,
+          "drv_cnt": 384,
+          "cust_rat": 1689.4,
+          "cust_cnt": 384
+        },
+        "Bike": {
+          "total": 455,
+          "success": 276,
+          "value": 33093.0,
+          "distance": 2907.2,
+          "drv_rat": 1194.2,
+          "drv_cnt": 276,
+          "cust_rat": 1212.8,
+          "cust_cnt": 276
+        },
+        "Prime Plus": {
+          "total": 458,
+          "success": 299,
+          "value": 107069.0,
+          "distance": 2888.6,
+          "drv_rat": 1295.4,
+          "drv_cnt": 299,
+          "cust_rat": 1319.9,
+          "cust_cnt": 299
+        },
+        "Auto": {
+          "total": 711,
+          "success": 452,
+          "value": 91393.0,
+          "distance": 4511.4,
+          "drv_rat": 1965.2,
+          "drv_cnt": 452,
+          "cust_rat": 1979.5,
+          "cust_cnt": 452
+        },
+        "eBike": {
+          "total": 280,
+          "success": 164,
+          "value": 16311.0,
+          "distance": 1656.9,
+          "drv_rat": 718.8,
+          "drv_cnt": 164,
+          "cust_rat": 728.8,
+          "cust_cnt": 164
+        },
+        "Prime SUV": {
+          "total": 293,
+          "success": 181,
+          "value": 83602.0,
+          "distance": 1878.1,
+          "drv_rat": 782.4,
+          "drv_cnt": 181,
+          "cust_rat": 793.2,
+          "cust_cnt": 181
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 635,
+          "value": 154776.0
+        },
+        "UPI": {
+          "count": 907,
+          "value": 226424.0
+        },
+        "Debit Card": {
+          "count": 163,
+          "value": 42862.0
+        },
+        "Credit Card": {
+          "count": 195,
+          "value": 52921.0
+        },
+        "Ola Money": {
+          "count": 162,
+          "value": 41642.0
+        }
+      },
+      "drv_reasons": {
+        "More than permitted people in there": 104,
+        "Personal & Car related issues": 217,
+        "Customer related issue": 159,
+        "The customer was coughing/sick": 100
+      },
+      "cust_reasons": {
+        "Change of plans": 76,
+        "Driver is not moving towards pickup location": 97,
+        "Driver asked to cancel": 76,
+        "Wrong Address": 56,
+        "AC is not working": 42
+      }
+    },
+    "2026-10-12": {
+      "date": "2026-10-12",
+      "total": 3068,
+      "success": 1900,
+      "driver_cancel": 542,
+      "customer_cancel": 312,
+      "driver_not_found": 314,
+      "value": 481470.0,
+      "distance": 19170.6,
+      "dist_count": 1900,
+      "drv_rat_sum": 8245.1,
+      "drv_rat_cnt": 1900,
+      "cust_rat_sum": 8366.5,
+      "cust_rat_cnt": 1900,
+      "vehicles": {
+        "Prime Plus": {
+          "total": 423,
+          "success": 266,
+          "value": 101774.0,
+          "distance": 2787.3,
+          "drv_rat": 1158.4,
+          "drv_cnt": 266,
+          "cust_rat": 1164.4,
+          "cust_cnt": 266
+        },
+        "Bike": {
+          "total": 454,
+          "success": 275,
+          "value": 31525.0,
+          "distance": 2732.4,
+          "drv_rat": 1193.6,
+          "drv_cnt": 275,
+          "cust_rat": 1211.5,
+          "cust_cnt": 275
+        },
+        "Prime Sedan": {
+          "total": 491,
+          "success": 302,
+          "value": 92480.0,
+          "distance": 3009.8,
+          "drv_rat": 1307.5,
+          "drv_cnt": 302,
+          "cust_rat": 1334.3,
+          "cust_cnt": 302
+        },
+        "Auto": {
+          "total": 701,
+          "success": 434,
+          "value": 87642.0,
+          "distance": 4300.1,
+          "drv_rat": 1893.9,
+          "drv_cnt": 434,
+          "cust_rat": 1916.8,
+          "cust_cnt": 434
+        },
+        "Prime SUV": {
+          "total": 271,
+          "success": 171,
+          "value": 76699.0,
+          "distance": 1664.3,
+          "drv_rat": 743.8,
+          "drv_cnt": 171,
+          "cust_rat": 754.6,
+          "cust_cnt": 171
+        },
+        "Mini": {
+          "total": 504,
+          "success": 310,
+          "value": 76708.0,
+          "distance": 3143.3,
+          "drv_rat": 1334.4,
+          "drv_cnt": 310,
+          "cust_rat": 1362.5,
+          "cust_cnt": 310
+        },
+        "eBike": {
+          "total": 224,
+          "success": 142,
+          "value": 14642.0,
+          "distance": 1533.4,
+          "drv_rat": 613.5,
+          "drv_cnt": 142,
+          "cust_rat": 622.4,
+          "cust_cnt": 142
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 823,
+          "value": 206935.0
+        },
+        "Cash": {
+          "count": 591,
+          "value": 149317.0
+        },
+        "Ola Money": {
+          "count": 138,
+          "value": 30942.0
+        },
+        "Debit Card": {
+          "count": 153,
+          "value": 44498.0
+        },
+        "Credit Card": {
+          "count": 195,
+          "value": 49778.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 191,
+        "The customer was coughing/sick": 87,
+        "Customer related issue": 164,
+        "More than permitted people in there": 100
+      },
+      "cust_reasons": {
+        "AC is not working": 36,
+        "Wrong Address": 59,
+        "Driver asked to cancel": 67,
+        "Change of plans": 64,
+        "Driver is not moving towards pickup location": 86
+      }
+    },
+    "2026-10-13": {
+      "date": "2026-10-13",
+      "total": 3308,
+      "success": 2008,
+      "driver_cancel": 609,
+      "customer_cancel": 335,
+      "driver_not_found": 356,
+      "value": 519393.0,
+      "distance": 20461.5,
+      "dist_count": 2008,
+      "drv_rat_sum": 8716.8,
+      "drv_rat_cnt": 2008,
+      "cust_rat_sum": 8816.9,
+      "cust_rat_cnt": 2008,
+      "vehicles": {
+        "Auto": {
+          "total": 737,
+          "success": 447,
+          "value": 92103.0,
+          "distance": 4618.8,
+          "drv_rat": 1942.6,
+          "drv_cnt": 447,
+          "cust_rat": 1974.8,
+          "cust_cnt": 447
+        },
+        "Bike": {
+          "total": 431,
+          "success": 263,
+          "value": 30232.0,
+          "distance": 2620.7,
+          "drv_rat": 1143.7,
+          "drv_cnt": 263,
+          "cust_rat": 1159.5,
+          "cust_cnt": 263
+        },
+        "Prime Sedan": {
+          "total": 524,
+          "success": 314,
+          "value": 100217.0,
+          "distance": 3296.5,
+          "drv_rat": 1355.9,
+          "drv_cnt": 314,
+          "cust_rat": 1361.8,
+          "cust_cnt": 314
+        },
+        "Mini": {
+          "total": 628,
+          "success": 368,
+          "value": 89578.0,
+          "distance": 3666.8,
+          "drv_rat": 1588.7,
+          "drv_cnt": 368,
+          "cust_rat": 1621.7,
+          "cust_cnt": 368
+        },
+        "Prime Plus": {
+          "total": 414,
+          "success": 266,
+          "value": 100956.0,
+          "distance": 2720.1,
+          "drv_rat": 1152.9,
+          "drv_cnt": 266,
+          "cust_rat": 1172.1,
+          "cust_cnt": 266
+        },
+        "Prime SUV": {
+          "total": 323,
+          "success": 200,
+          "value": 91365.0,
+          "distance": 2003.7,
+          "drv_rat": 877.3,
+          "drv_cnt": 200,
+          "cust_rat": 870.3,
+          "cust_cnt": 200
+        },
+        "eBike": {
+          "total": 251,
+          "success": 150,
+          "value": 14942.0,
+          "distance": 1534.9,
+          "drv_rat": 655.7,
+          "drv_cnt": 150,
+          "cust_rat": 656.7,
+          "cust_cnt": 150
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 616,
+          "value": 154379.0
+        },
+        "UPI": {
+          "count": 919,
+          "value": 243248.0
+        },
+        "Credit Card": {
+          "count": 200,
+          "value": 52466.0
+        },
+        "Debit Card": {
+          "count": 126,
+          "value": 31905.0
+        },
+        "Ola Money": {
+          "count": 147,
+          "value": 37395.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 156,
+        "Personal & Car related issues": 233,
+        "The customer was coughing/sick": 109,
+        "More than permitted people in there": 111
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 88,
+        "Change of plans": 74,
+        "Driver is not moving towards pickup location": 85,
+        "Wrong Address": 56,
+        "AC is not working": 32
+      }
+    },
+    "2026-10-14": {
+      "date": "2026-10-14",
+      "total": 3205,
+      "success": 2013,
+      "driver_cancel": 571,
+      "customer_cancel": 306,
+      "driver_not_found": 315,
+      "value": 507163.0,
+      "distance": 20024.3,
+      "dist_count": 2013,
+      "drv_rat_sum": 8758.2,
+      "drv_rat_cnt": 2013,
+      "cust_rat_sum": 8833.8,
+      "cust_rat_cnt": 2013,
+      "vehicles": {
+        "Mini": {
+          "total": 563,
+          "success": 352,
+          "value": 85967.0,
+          "distance": 3499.9,
+          "drv_rat": 1526.4,
+          "drv_cnt": 352,
+          "cust_rat": 1547.2,
+          "cust_cnt": 352
+        },
+        "Bike": {
+          "total": 458,
+          "success": 291,
+          "value": 32006.0,
+          "distance": 2785.4,
+          "drv_rat": 1258.8,
+          "drv_cnt": 291,
+          "cust_rat": 1283.6,
+          "cust_cnt": 291
+        },
+        "Auto": {
+          "total": 708,
+          "success": 444,
+          "value": 89133.0,
+          "distance": 4472.7,
+          "drv_rat": 1940.4,
+          "drv_cnt": 444,
+          "cust_rat": 1941.1,
+          "cust_cnt": 444
+        },
+        "Prime SUV": {
+          "total": 307,
+          "success": 180,
+          "value": 83980.0,
+          "distance": 1930.6,
+          "drv_rat": 786.0,
+          "drv_cnt": 180,
+          "cust_rat": 789.1,
+          "cust_cnt": 180
+        },
+        "eBike": {
+          "total": 245,
+          "success": 151,
+          "value": 13893.0,
+          "distance": 1373.1,
+          "drv_rat": 656.8,
+          "drv_cnt": 151,
+          "cust_rat": 661.5,
+          "cust_cnt": 151
+        },
+        "Prime Plus": {
+          "total": 401,
+          "success": 249,
+          "value": 92144.0,
+          "distance": 2394.8,
+          "drv_rat": 1085.5,
+          "drv_cnt": 249,
+          "cust_rat": 1091.3,
+          "cust_cnt": 249
+        },
+        "Prime Sedan": {
+          "total": 523,
+          "success": 346,
+          "value": 110040.0,
+          "distance": 3567.8,
+          "drv_rat": 1504.3,
+          "drv_cnt": 346,
+          "cust_rat": 1520.0,
+          "cust_cnt": 346
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 620,
+          "value": 161674.0
+        },
+        "Debit Card": {
+          "count": 143,
+          "value": 34223.0
+        },
+        "UPI": {
+          "count": 913,
+          "value": 226490.0
+        },
+        "Credit Card": {
+          "count": 192,
+          "value": 46268.0
+        },
+        "Ola Money": {
+          "count": 145,
+          "value": 38508.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 166,
+        "Personal & Car related issues": 209,
+        "The customer was coughing/sick": 100,
+        "More than permitted people in there": 96
+      },
+      "cust_reasons": {
+        "Change of plans": 68,
+        "Driver is not moving towards pickup location": 71,
+        "Wrong Address": 55,
+        "Driver asked to cancel": 82,
+        "AC is not working": 30
+      }
+    },
+    "2026-10-15": {
+      "date": "2026-10-15",
+      "total": 3191,
+      "success": 1974,
+      "driver_cancel": 554,
+      "customer_cancel": 334,
+      "driver_not_found": 329,
+      "value": 501936.0,
+      "distance": 19890.5,
+      "dist_count": 1974,
+      "drv_rat_sum": 8563.2,
+      "drv_rat_cnt": 1974,
+      "cust_rat_sum": 8664.4,
+      "cust_rat_cnt": 1974,
+      "vehicles": {
+        "Bike": {
+          "total": 466,
+          "success": 275,
+          "value": 32145.0,
+          "distance": 2775.9,
+          "drv_rat": 1186.9,
+          "drv_cnt": 275,
+          "cust_rat": 1204.4,
+          "cust_cnt": 275
+        },
+        "Prime Plus": {
+          "total": 414,
+          "success": 258,
+          "value": 93817.0,
+          "distance": 2483.2,
+          "drv_rat": 1125.0,
+          "drv_cnt": 258,
+          "cust_rat": 1139.7,
+          "cust_cnt": 258
+        },
+        "Auto": {
+          "total": 674,
+          "success": 403,
+          "value": 82685.0,
+          "distance": 4141.4,
+          "drv_rat": 1737.6,
+          "drv_cnt": 403,
+          "cust_rat": 1769.5,
+          "cust_cnt": 403
+        },
+        "Prime Sedan": {
+          "total": 528,
+          "success": 339,
+          "value": 109989.0,
+          "distance": 3595.4,
+          "drv_rat": 1485.5,
+          "drv_cnt": 339,
+          "cust_rat": 1485.0,
+          "cust_cnt": 339
+        },
+        "Mini": {
+          "total": 585,
+          "success": 387,
+          "value": 92967.0,
+          "distance": 3775.0,
+          "drv_rat": 1679.8,
+          "drv_cnt": 387,
+          "cust_rat": 1689.3,
+          "cust_cnt": 387
+        },
+        "Prime SUV": {
+          "total": 287,
+          "success": 177,
+          "value": 75953.0,
+          "distance": 1656.5,
+          "drv_rat": 765.5,
+          "drv_cnt": 177,
+          "cust_rat": 779.7,
+          "cust_cnt": 177
+        },
+        "eBike": {
+          "total": 237,
+          "success": 135,
+          "value": 14380.0,
+          "distance": 1463.1,
+          "drv_rat": 582.9,
+          "drv_cnt": 135,
+          "cust_rat": 596.8,
+          "cust_cnt": 135
+        }
+      },
+      "payments": {
+        "Credit Card": {
+          "count": 180,
+          "value": 46965.0
+        },
+        "Cash": {
+          "count": 569,
+          "value": 143576.0
+        },
+        "UPI": {
+          "count": 895,
+          "value": 231453.0
+        },
+        "Ola Money": {
+          "count": 141,
+          "value": 32243.0
+        },
+        "Debit Card": {
+          "count": 189,
+          "value": 47699.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 157,
+        "The customer was coughing/sick": 101,
+        "Personal & Car related issues": 198,
+        "More than permitted people in there": 98
+      },
+      "cust_reasons": {
+        "Driver is not moving towards pickup location": 85,
+        "Wrong Address": 56,
+        "Driver asked to cancel": 91,
+        "Change of plans": 68,
+        "AC is not working": 34
+      }
+    },
+    "2026-10-16": {
+      "date": "2026-10-16",
+      "total": 3170,
+      "success": 1973,
+      "driver_cancel": 546,
+      "customer_cancel": 318,
+      "driver_not_found": 333,
+      "value": 493600.0,
+      "distance": 19781.0,
+      "dist_count": 1973,
+      "drv_rat_sum": 8530.2,
+      "drv_rat_cnt": 1973,
+      "cust_rat_sum": 8639.2,
+      "cust_rat_cnt": 1973,
+      "vehicles": {
+        "Prime Sedan": {
+          "total": 517,
+          "success": 311,
+          "value": 96227.0,
+          "distance": 3152.2,
+          "drv_rat": 1338.1,
+          "drv_cnt": 311,
+          "cust_rat": 1369.7,
+          "cust_cnt": 311
+        },
+        "Prime SUV": {
+          "total": 268,
+          "success": 165,
+          "value": 74934.0,
+          "distance": 1634.3,
+          "drv_rat": 709.0,
+          "drv_cnt": 165,
+          "cust_rat": 720.3,
+          "cust_cnt": 165
+        },
+        "Mini": {
+          "total": 579,
+          "success": 371,
+          "value": 85889.0,
+          "distance": 3559.5,
+          "drv_rat": 1595.8,
+          "drv_cnt": 371,
+          "cust_rat": 1610.4,
+          "cust_cnt": 371
+        },
+        "eBike": {
+          "total": 273,
+          "success": 169,
+          "value": 17478.0,
+          "distance": 1800.3,
+          "drv_rat": 740.2,
+          "drv_cnt": 169,
+          "cust_rat": 723.1,
+          "cust_cnt": 169
+        },
+        "Bike": {
+          "total": 416,
+          "success": 258,
+          "value": 30433.0,
+          "distance": 2585.2,
+          "drv_rat": 1120.0,
+          "drv_cnt": 258,
+          "cust_rat": 1132.4,
+          "cust_cnt": 258
+        },
+        "Auto": {
+          "total": 705,
+          "success": 438,
+          "value": 91677.0,
+          "distance": 4515.1,
+          "drv_rat": 1903.5,
+          "drv_cnt": 438,
+          "cust_rat": 1930.4,
+          "cust_cnt": 438
+        },
+        "Prime Plus": {
+          "total": 412,
+          "success": 261,
+          "value": 96962.0,
+          "distance": 2534.4,
+          "drv_rat": 1123.6,
+          "drv_cnt": 261,
+          "cust_rat": 1152.9,
+          "cust_cnt": 261
+        }
+      },
+      "payments": {
+        "Debit Card": {
+          "count": 177,
+          "value": 46634.0
+        },
+        "Credit Card": {
+          "count": 222,
+          "value": 53919.0
+        },
+        "Cash": {
+          "count": 584,
+          "value": 146150.0
+        },
+        "Ola Money": {
+          "count": 139,
+          "value": 35117.0
+        },
+        "UPI": {
+          "count": 851,
+          "value": 211780.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 149,
+        "The customer was coughing/sick": 86,
+        "More than permitted people in there": 108,
+        "Personal & Car related issues": 203
+      },
+      "cust_reasons": {
+        "Driver is not moving towards pickup location": 80,
+        "Change of plans": 55,
+        "Wrong Address": 54,
+        "AC is not working": 36,
+        "Driver asked to cancel": 93
+      }
+    },
+    "2026-10-17": {
+      "date": "2026-10-17",
+      "total": 3314,
+      "success": 2053,
+      "driver_cancel": 602,
+      "customer_cancel": 334,
+      "driver_not_found": 325,
+      "value": 518768.0,
+      "distance": 20832.7,
+      "dist_count": 2053,
+      "drv_rat_sum": 8899.2,
+      "drv_rat_cnt": 2053,
+      "cust_rat_sum": 9000.2,
+      "cust_rat_cnt": 2053,
+      "vehicles": {
+        "Prime Plus": {
+          "total": 437,
+          "success": 267,
+          "value": 98194.0,
+          "distance": 2655.8,
+          "drv_rat": 1159.0,
+          "drv_cnt": 267,
+          "cust_rat": 1162.9,
+          "cust_cnt": 267
+        },
+        "Prime Sedan": {
+          "total": 550,
+          "success": 361,
+          "value": 110570.0,
+          "distance": 3622.7,
+          "drv_rat": 1557.1,
+          "drv_cnt": 361,
+          "cust_rat": 1582.4,
+          "cust_cnt": 361
+        },
+        "Auto": {
+          "total": 766,
+          "success": 479,
+          "value": 96773.0,
+          "distance": 4738.5,
+          "drv_rat": 2067.3,
+          "drv_cnt": 479,
+          "cust_rat": 2099.3,
+          "cust_cnt": 479
+        },
+        "Bike": {
+          "total": 426,
+          "success": 259,
+          "value": 28837.0,
+          "distance": 2536.2,
+          "drv_rat": 1131.1,
+          "drv_cnt": 259,
+          "cust_rat": 1135.7,
+          "cust_cnt": 259
+        },
+        "eBike": {
+          "total": 279,
+          "success": 175,
+          "value": 17407.0,
+          "distance": 1790.9,
+          "drv_rat": 766.5,
+          "drv_cnt": 175,
+          "cust_rat": 767.9,
+          "cust_cnt": 175
+        },
+        "Prime SUV": {
+          "total": 277,
+          "success": 163,
+          "value": 77330.0,
+          "distance": 1769.4,
+          "drv_rat": 706.2,
+          "drv_cnt": 163,
+          "cust_rat": 717.9,
+          "cust_cnt": 163
+        },
+        "Mini": {
+          "total": 579,
+          "success": 349,
+          "value": 89657.0,
+          "distance": 3719.2,
+          "drv_rat": 1512.0,
+          "drv_cnt": 349,
+          "cust_rat": 1534.1,
+          "cust_cnt": 349
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 908,
+          "value": 228051.0
+        },
+        "Cash": {
+          "count": 647,
+          "value": 169688.0
+        },
+        "Debit Card": {
+          "count": 155,
+          "value": 38448.0
+        },
+        "Credit Card": {
+          "count": 202,
+          "value": 48797.0
+        },
+        "Ola Money": {
+          "count": 141,
+          "value": 33784.0
+        }
+      },
+      "drv_reasons": {
+        "The customer was coughing/sick": 112,
+        "Customer related issue": 150,
+        "Personal & Car related issues": 225,
+        "More than permitted people in there": 115
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 72,
+        "Change of plans": 71,
+        "Driver is not moving towards pickup location": 98,
+        "Wrong Address": 56,
+        "AC is not working": 37
+      }
+    },
+    "2026-10-18": {
+      "date": "2026-10-18",
+      "total": 3122,
+      "success": 1930,
+      "driver_cancel": 570,
+      "customer_cancel": 309,
+      "driver_not_found": 313,
+      "value": 492250.0,
+      "distance": 19591.1,
+      "dist_count": 1930,
+      "drv_rat_sum": 8379.0,
+      "drv_rat_cnt": 1930,
+      "cust_rat_sum": 8477.4,
+      "cust_rat_cnt": 1930,
+      "vehicles": {
+        "Prime Plus": {
+          "total": 410,
+          "success": 263,
+          "value": 98216.0,
+          "distance": 2655.6,
+          "drv_rat": 1134.7,
+          "drv_cnt": 263,
+          "cust_rat": 1162.9,
+          "cust_cnt": 263
+        },
+        "eBike": {
+          "total": 235,
+          "success": 147,
+          "value": 15263.0,
+          "distance": 1569.2,
+          "drv_rat": 636.7,
+          "drv_cnt": 147,
+          "cust_rat": 641.3,
+          "cust_cnt": 147
+        },
+        "Prime Sedan": {
+          "total": 534,
+          "success": 315,
+          "value": 100251.0,
+          "distance": 3382.2,
+          "drv_rat": 1373.0,
+          "drv_cnt": 315,
+          "cust_rat": 1383.0,
+          "cust_cnt": 315
+        },
+        "Auto": {
+          "total": 691,
+          "success": 427,
+          "value": 82560.0,
+          "distance": 4047.7,
+          "drv_rat": 1855.3,
+          "drv_cnt": 427,
+          "cust_rat": 1867.4,
+          "cust_cnt": 427
+        },
+        "Bike": {
+          "total": 445,
+          "success": 263,
+          "value": 31394.0,
+          "distance": 2645.7,
+          "drv_rat": 1130.2,
+          "drv_cnt": 263,
+          "cust_rat": 1161.7,
+          "cust_cnt": 263
+        },
+        "Mini": {
+          "total": 544,
+          "success": 341,
+          "value": 84205.0,
+          "distance": 3516.4,
+          "drv_rat": 1496.2,
+          "drv_cnt": 341,
+          "cust_rat": 1496.9,
+          "cust_cnt": 341
+        },
+        "Prime SUV": {
+          "total": 263,
+          "success": 174,
+          "value": 80361.0,
+          "distance": 1774.3,
+          "drv_rat": 752.9,
+          "drv_cnt": 174,
+          "cust_rat": 764.2,
+          "cust_cnt": 174
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 853,
+          "value": 222809.0
+        },
+        "Cash": {
+          "count": 589,
+          "value": 145636.0
+        },
+        "Credit Card": {
+          "count": 197,
+          "value": 50696.0
+        },
+        "Ola Money": {
+          "count": 154,
+          "value": 39904.0
+        },
+        "Debit Card": {
+          "count": 137,
+          "value": 33205.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 197,
+        "More than permitted people in there": 125,
+        "The customer was coughing/sick": 88,
+        "Customer related issue": 160
+      },
+      "cust_reasons": {
+        "Change of plans": 78,
+        "Wrong Address": 45,
+        "Driver is not moving towards pickup location": 80,
+        "Driver asked to cancel": 72,
+        "AC is not working": 34
+      }
+    },
+    "2026-10-19": {
+      "date": "2026-10-19",
+      "total": 3222,
+      "success": 1981,
+      "driver_cancel": 570,
+      "customer_cancel": 302,
+      "driver_not_found": 369,
+      "value": 500307.0,
+      "distance": 19981.9,
+      "dist_count": 1981,
+      "drv_rat_sum": 8573.2,
+      "drv_rat_cnt": 1981,
+      "cust_rat_sum": 8683.3,
+      "cust_rat_cnt": 1981,
+      "vehicles": {
+        "Prime SUV": {
+          "total": 291,
+          "success": 185,
+          "value": 84932.0,
+          "distance": 1882.9,
+          "drv_rat": 795.3,
+          "drv_cnt": 185,
+          "cust_rat": 811.9,
+          "cust_cnt": 185
+        },
+        "Prime Plus": {
+          "total": 408,
+          "success": 252,
+          "value": 90535.0,
+          "distance": 2417.3,
+          "drv_rat": 1091.6,
+          "drv_cnt": 252,
+          "cust_rat": 1103.8,
+          "cust_cnt": 252
+        },
+        "Mini": {
+          "total": 581,
+          "success": 359,
+          "value": 89942.0,
+          "distance": 3771.2,
+          "drv_rat": 1550.7,
+          "drv_cnt": 359,
+          "cust_rat": 1578.2,
+          "cust_cnt": 359
+        },
+        "Prime Sedan": {
+          "total": 535,
+          "success": 326,
+          "value": 101853.0,
+          "distance": 3299.2,
+          "drv_rat": 1417.0,
+          "drv_cnt": 326,
+          "cust_rat": 1423.3,
+          "cust_cnt": 326
+        },
+        "Auto": {
+          "total": 704,
+          "success": 447,
+          "value": 86185.0,
+          "distance": 4286.3,
+          "drv_rat": 1933.5,
+          "drv_cnt": 447,
+          "cust_rat": 1960.9,
+          "cust_cnt": 447
+        },
+        "Bike": {
+          "total": 442,
+          "success": 263,
+          "value": 30711.0,
+          "distance": 2667.8,
+          "drv_rat": 1145.8,
+          "drv_cnt": 263,
+          "cust_rat": 1151.5,
+          "cust_cnt": 263
+        },
+        "eBike": {
+          "total": 261,
+          "success": 149,
+          "value": 16149.0,
+          "distance": 1657.2,
+          "drv_rat": 639.3,
+          "drv_cnt": 149,
+          "cust_rat": 653.7,
+          "cust_cnt": 149
+        }
+      },
+      "payments": {
+        "Credit Card": {
+          "count": 206,
+          "value": 50383.0
+        },
+        "Cash": {
+          "count": 586,
+          "value": 147656.0
+        },
+        "UPI": {
+          "count": 897,
+          "value": 224114.0
+        },
+        "Debit Card": {
+          "count": 146,
+          "value": 41306.0
+        },
+        "Ola Money": {
+          "count": 146,
+          "value": 36848.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 166,
+        "Personal & Car related issues": 199,
+        "More than permitted people in there": 113,
+        "The customer was coughing/sick": 92
+      },
+      "cust_reasons": {
+        "AC is not working": 38,
+        "Driver is not moving towards pickup location": 89,
+        "Wrong Address": 43,
+        "Driver asked to cancel": 67,
+        "Change of plans": 65
+      }
+    },
+    "2026-10-20": {
+      "date": "2026-10-20",
+      "total": 3219,
+      "success": 1966,
+      "driver_cancel": 584,
+      "customer_cancel": 310,
+      "driver_not_found": 359,
+      "value": 499598.0,
+      "distance": 19598.5,
+      "dist_count": 1966,
+      "drv_rat_sum": 8510.9,
+      "drv_rat_cnt": 1966,
+      "cust_rat_sum": 8613.4,
+      "cust_rat_cnt": 1966,
+      "vehicles": {
+        "Prime SUV": {
+          "total": 316,
+          "success": 196,
+          "value": 93801.0,
+          "distance": 2071.0,
+          "drv_rat": 854.4,
+          "drv_cnt": 196,
+          "cust_rat": 862.9,
+          "cust_cnt": 196
+        },
+        "Bike": {
+          "total": 437,
+          "success": 283,
+          "value": 32694.0,
+          "distance": 2756.4,
+          "drv_rat": 1228.3,
+          "drv_cnt": 283,
+          "cust_rat": 1244.9,
+          "cust_cnt": 283
+        },
+        "Prime Sedan": {
+          "total": 525,
+          "success": 318,
+          "value": 98653.0,
+          "distance": 3234.1,
+          "drv_rat": 1368.3,
+          "drv_cnt": 318,
+          "cust_rat": 1399.4,
+          "cust_cnt": 318
+        },
+        "Prime Plus": {
+          "total": 425,
+          "success": 241,
+          "value": 90846.0,
+          "distance": 2475.2,
+          "drv_rat": 1047.1,
+          "drv_cnt": 241,
+          "cust_rat": 1063.8,
+          "cust_cnt": 241
+        },
+        "Mini": {
+          "total": 586,
+          "success": 363,
+          "value": 87959.0,
+          "distance": 3589.4,
+          "drv_rat": 1568.7,
+          "drv_cnt": 363,
+          "cust_rat": 1584.5,
+          "cust_cnt": 363
+        },
+        "Auto": {
+          "total": 666,
+          "success": 395,
+          "value": 78895.0,
+          "distance": 3817.6,
+          "drv_rat": 1703.8,
+          "drv_cnt": 395,
+          "cust_rat": 1722.6,
+          "cust_cnt": 395
+        },
+        "eBike": {
+          "total": 264,
+          "success": 170,
+          "value": 16750.0,
+          "distance": 1654.8,
+          "drv_rat": 740.3,
+          "drv_cnt": 170,
+          "cust_rat": 735.3,
+          "cust_cnt": 170
+        }
+      },
+      "payments": {
+        "Ola Money": {
+          "count": 144,
+          "value": 35187.0
+        },
+        "Credit Card": {
+          "count": 207,
+          "value": 52344.0
+        },
+        "Debit Card": {
+          "count": 166,
+          "value": 43989.0
+        },
+        "UPI": {
+          "count": 893,
+          "value": 226800.0
+        },
+        "Cash": {
+          "count": 556,
+          "value": 141278.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 173,
+        "Personal & Car related issues": 200,
+        "The customer was coughing/sick": 106,
+        "More than permitted people in there": 105
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 75,
+        "AC is not working": 40,
+        "Driver is not moving towards pickup location": 87,
+        "Wrong Address": 45,
+        "Change of plans": 63
+      }
+    },
+    "2026-10-21": {
+      "date": "2026-10-21",
+      "total": 3286,
+      "success": 2052,
+      "driver_cancel": 580,
+      "customer_cancel": 338,
+      "driver_not_found": 316,
+      "value": 518289.0,
+      "distance": 20899.8,
+      "dist_count": 2052,
+      "drv_rat_sum": 8906.7,
+      "drv_rat_cnt": 2052,
+      "cust_rat_sum": 9001.6,
+      "cust_rat_cnt": 2052,
+      "vehicles": {
+        "Prime Sedan": {
+          "total": 561,
+          "success": 362,
+          "value": 115566.0,
+          "distance": 3789.3,
+          "drv_rat": 1575.7,
+          "drv_cnt": 362,
+          "cust_rat": 1588.5,
+          "cust_cnt": 362
+        },
+        "Auto": {
+          "total": 752,
+          "success": 468,
+          "value": 95117.0,
+          "distance": 4786.7,
+          "drv_rat": 2038.5,
+          "drv_cnt": 468,
+          "cust_rat": 2059.6,
+          "cust_cnt": 468
+        },
+        "Bike": {
+          "total": 463,
+          "success": 288,
+          "value": 35062.0,
+          "distance": 3089.0,
+          "drv_rat": 1241.9,
+          "drv_cnt": 288,
+          "cust_rat": 1261.6,
+          "cust_cnt": 288
+        },
+        "Prime Plus": {
+          "total": 419,
+          "success": 265,
+          "value": 94707.0,
+          "distance": 2523.9,
+          "drv_rat": 1149.3,
+          "drv_cnt": 265,
+          "cust_rat": 1165.3,
+          "cust_cnt": 265
+        },
+        "eBike": {
+          "total": 236,
+          "success": 154,
+          "value": 15597.0,
+          "distance": 1636.8,
+          "drv_rat": 663.0,
+          "drv_cnt": 154,
+          "cust_rat": 665.9,
+          "cust_cnt": 154
+        },
+        "Mini": {
+          "total": 573,
+          "success": 335,
+          "value": 81977.0,
+          "distance": 3328.4,
+          "drv_rat": 1456.0,
+          "drv_cnt": 335,
+          "cust_rat": 1470.7,
+          "cust_cnt": 335
+        },
+        "Prime SUV": {
+          "total": 282,
+          "success": 180,
+          "value": 80263.0,
+          "distance": 1745.7,
+          "drv_rat": 782.3,
+          "drv_cnt": 180,
+          "cust_rat": 790.0,
+          "cust_cnt": 180
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 638,
+          "value": 163325.0
+        },
+        "UPI": {
+          "count": 908,
+          "value": 223902.0
+        },
+        "Debit Card": {
+          "count": 176,
+          "value": 44656.0
+        },
+        "Ola Money": {
+          "count": 145,
+          "value": 38428.0
+        },
+        "Credit Card": {
+          "count": 185,
+          "value": 47978.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 203,
+        "More than permitted people in there": 94,
+        "The customer was coughing/sick": 106,
+        "Customer related issue": 177
+      },
+      "cust_reasons": {
+        "Change of plans": 79,
+        "Driver asked to cancel": 78,
+        "AC is not working": 33,
+        "Wrong Address": 54,
+        "Driver is not moving towards pickup location": 94
+      }
+    },
+    "2026-10-22": {
+      "date": "2026-10-22",
+      "total": 3237,
+      "success": 1999,
+      "driver_cancel": 576,
+      "customer_cancel": 361,
+      "driver_not_found": 301,
+      "value": 515175.0,
+      "distance": 20393.6,
+      "dist_count": 1999,
+      "drv_rat_sum": 8674.2,
+      "drv_rat_cnt": 1999,
+      "cust_rat_sum": 8764.1,
+      "cust_rat_cnt": 1999,
+      "vehicles": {
+        "Prime Sedan": {
+          "total": 509,
+          "success": 320,
+          "value": 103993.0,
+          "distance": 3440.2,
+          "drv_rat": 1386.0,
+          "drv_cnt": 320,
+          "cust_rat": 1411.4,
+          "cust_cnt": 320
+        },
+        "Mini": {
+          "total": 614,
+          "success": 379,
+          "value": 91018.0,
+          "distance": 3778.2,
+          "drv_rat": 1645.2,
+          "drv_cnt": 379,
+          "cust_rat": 1665.8,
+          "cust_cnt": 379
+        },
+        "Prime Plus": {
+          "total": 420,
+          "success": 260,
+          "value": 98300.0,
+          "distance": 2679.7,
+          "drv_rat": 1126.4,
+          "drv_cnt": 260,
+          "cust_rat": 1143.7,
+          "cust_cnt": 260
+        },
+        "Auto": {
+          "total": 714,
+          "success": 436,
+          "value": 87411.0,
+          "distance": 4210.9,
+          "drv_rat": 1884.9,
+          "drv_cnt": 436,
+          "cust_rat": 1896.2,
+          "cust_cnt": 436
+        },
+        "Prime SUV": {
+          "total": 302,
+          "success": 187,
+          "value": 87500.0,
+          "distance": 1958.5,
+          "drv_rat": 815.5,
+          "drv_cnt": 187,
+          "cust_rat": 818.4,
+          "cust_cnt": 187
+        },
+        "Bike": {
+          "total": 424,
+          "success": 264,
+          "value": 31148.0,
+          "distance": 2672.5,
+          "drv_rat": 1147.7,
+          "drv_cnt": 264,
+          "cust_rat": 1157.7,
+          "cust_cnt": 264
+        },
+        "eBike": {
+          "total": 254,
+          "success": 153,
+          "value": 15805.0,
+          "distance": 1653.6,
+          "drv_rat": 668.5,
+          "drv_cnt": 153,
+          "cust_rat": 670.9,
+          "cust_cnt": 153
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 876,
+          "value": 240043.0
+        },
+        "Cash": {
+          "count": 590,
+          "value": 143808.0
+        },
+        "Credit Card": {
+          "count": 225,
+          "value": 54550.0
+        },
+        "Ola Money": {
+          "count": 134,
+          "value": 35940.0
+        },
+        "Debit Card": {
+          "count": 174,
+          "value": 40834.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 180,
+        "Customer related issue": 161,
+        "The customer was coughing/sick": 107,
+        "More than permitted people in there": 128
+      },
+      "cust_reasons": {
+        "Driver is not moving towards pickup location": 97,
+        "Change of plans": 94,
+        "Wrong Address": 57,
+        "AC is not working": 33,
+        "Driver asked to cancel": 80
+      }
+    },
+    "2026-10-23": {
+      "date": "2026-10-23",
+      "total": 3315,
+      "success": 2042,
+      "driver_cancel": 616,
+      "customer_cancel": 327,
+      "driver_not_found": 330,
+      "value": 514986.0,
+      "distance": 20566.3,
+      "dist_count": 2042,
+      "drv_rat_sum": 8859.6,
+      "drv_rat_cnt": 2042,
+      "cust_rat_sum": 8958.0,
+      "cust_rat_cnt": 2042,
+      "vehicles": {
+        "Auto": {
+          "total": 723,
+          "success": 453,
+          "value": 97347.0,
+          "distance": 4855.7,
+          "drv_rat": 1965.2,
+          "drv_cnt": 453,
+          "cust_rat": 1992.0,
+          "cust_cnt": 453
+        },
+        "Prime Plus": {
+          "total": 457,
+          "success": 270,
+          "value": 97375.0,
+          "distance": 2596.5,
+          "drv_rat": 1165.5,
+          "drv_cnt": 270,
+          "cust_rat": 1181.7,
+          "cust_cnt": 270
+        },
+        "Bike": {
+          "total": 442,
+          "success": 287,
+          "value": 33772.0,
+          "distance": 2951.0,
+          "drv_rat": 1239.6,
+          "drv_cnt": 287,
+          "cust_rat": 1258.1,
+          "cust_cnt": 287
+        },
+        "Prime Sedan": {
+          "total": 537,
+          "success": 340,
+          "value": 104574.0,
+          "distance": 3369.9,
+          "drv_rat": 1482.4,
+          "drv_cnt": 340,
+          "cust_rat": 1491.4,
+          "cust_cnt": 340
+        },
+        "eBike": {
+          "total": 253,
+          "success": 148,
+          "value": 14909.0,
+          "distance": 1496.7,
+          "drv_rat": 647.2,
+          "drv_cnt": 148,
+          "cust_rat": 642.2,
+          "cust_cnt": 148
+        },
+        "Prime SUV": {
+          "total": 320,
+          "success": 179,
+          "value": 81989.0,
+          "distance": 1817.8,
+          "drv_rat": 771.3,
+          "drv_cnt": 179,
+          "cust_rat": 793.6,
+          "cust_cnt": 179
+        },
+        "Mini": {
+          "total": 583,
+          "success": 365,
+          "value": 85020.0,
+          "distance": 3478.7,
+          "drv_rat": 1588.4,
+          "drv_cnt": 365,
+          "cust_rat": 1599.0,
+          "cust_cnt": 365
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 962,
+          "value": 246328.0
+        },
+        "Credit Card": {
+          "count": 194,
+          "value": 50228.0
+        },
+        "Debit Card": {
+          "count": 172,
+          "value": 44521.0
+        },
+        "Cash": {
+          "count": 578,
+          "value": 141917.0
+        },
+        "Ola Money": {
+          "count": 136,
+          "value": 31992.0
+        }
+      },
+      "drv_reasons": {
+        "More than permitted people in there": 122,
+        "The customer was coughing/sick": 100,
+        "Customer related issue": 185,
+        "Personal & Car related issues": 209
+      },
+      "cust_reasons": {
+        "Driver is not moving towards pickup location": 87,
+        "Driver asked to cancel": 90,
+        "AC is not working": 29,
+        "Wrong Address": 48,
+        "Change of plans": 73
+      }
+    },
+    "2026-10-24": {
+      "date": "2026-10-24",
+      "total": 3193,
+      "success": 1935,
+      "driver_cancel": 560,
+      "customer_cancel": 349,
+      "driver_not_found": 349,
+      "value": 496420.0,
+      "distance": 19907.0,
+      "dist_count": 1935,
+      "drv_rat_sum": 8421.6,
+      "drv_rat_cnt": 1935,
+      "cust_rat_sum": 8489.9,
+      "cust_rat_cnt": 1935,
+      "vehicles": {
+        "Bike": {
+          "total": 449,
+          "success": 267,
+          "value": 32222.0,
+          "distance": 2846.3,
+          "drv_rat": 1165.6,
+          "drv_cnt": 267,
+          "cust_rat": 1168.9,
+          "cust_cnt": 267
+        },
+        "eBike": {
+          "total": 283,
+          "success": 171,
+          "value": 17330.0,
+          "distance": 1763.3,
+          "drv_rat": 741.9,
+          "drv_cnt": 171,
+          "cust_rat": 758.0,
+          "cust_cnt": 171
+        },
+        "Auto": {
+          "total": 675,
+          "success": 420,
+          "value": 88428.0,
+          "distance": 4314.0,
+          "drv_rat": 1827.2,
+          "drv_cnt": 420,
+          "cust_rat": 1844.7,
+          "cust_cnt": 420
+        },
+        "Prime Sedan": {
+          "total": 540,
+          "success": 315,
+          "value": 96302.0,
+          "distance": 3077.5,
+          "drv_rat": 1387.9,
+          "drv_cnt": 315,
+          "cust_rat": 1374.7,
+          "cust_cnt": 315
+        },
+        "Mini": {
+          "total": 534,
+          "success": 339,
+          "value": 88432.0,
+          "distance": 3588.3,
+          "drv_rat": 1464.9,
+          "drv_cnt": 339,
+          "cust_rat": 1490.2,
+          "cust_cnt": 339
+        },
+        "Prime Plus": {
+          "total": 437,
+          "success": 245,
+          "value": 95518.0,
+          "distance": 2575.5,
+          "drv_rat": 1053.3,
+          "drv_cnt": 245,
+          "cust_rat": 1079.1,
+          "cust_cnt": 245
+        },
+        "Prime SUV": {
+          "total": 275,
+          "success": 178,
+          "value": 78188.0,
+          "distance": 1742.1,
+          "drv_rat": 780.8,
+          "drv_cnt": 178,
+          "cust_rat": 774.3,
+          "cust_cnt": 178
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 571,
+          "value": 154311.0
+        },
+        "Ola Money": {
+          "count": 141,
+          "value": 37536.0
+        },
+        "Credit Card": {
+          "count": 198,
+          "value": 50467.0
+        },
+        "UPI": {
+          "count": 875,
+          "value": 216679.0
+        },
+        "Debit Card": {
+          "count": 150,
+          "value": 37427.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 218,
+        "More than permitted people in there": 92,
+        "Customer related issue": 162,
+        "The customer was coughing/sick": 88
+      },
+      "cust_reasons": {
+        "Driver is not moving towards pickup location": 91,
+        "Wrong Address": 52,
+        "Change of plans": 86,
+        "AC is not working": 38,
+        "Driver asked to cancel": 82
+      }
+    },
+    "2026-10-25": {
+      "date": "2026-10-25",
+      "total": 3333,
+      "success": 2064,
+      "driver_cancel": 603,
+      "customer_cancel": 340,
+      "driver_not_found": 326,
+      "value": 537071.0,
+      "distance": 20833.5,
+      "dist_count": 2064,
+      "drv_rat_sum": 8968.4,
+      "drv_rat_cnt": 2064,
+      "cust_rat_sum": 9036.0,
+      "cust_rat_cnt": 2064,
+      "vehicles": {
+        "Mini": {
+          "total": 611,
+          "success": 377,
+          "value": 94472.0,
+          "distance": 3898.2,
+          "drv_rat": 1639.2,
+          "drv_cnt": 377,
+          "cust_rat": 1650.1,
+          "cust_cnt": 377
+        },
+        "Bike": {
+          "total": 440,
+          "success": 255,
+          "value": 28784.0,
+          "distance": 2457.4,
+          "drv_rat": 1100.8,
+          "drv_cnt": 255,
+          "cust_rat": 1113.6,
+          "cust_cnt": 255
+        },
+        "Auto": {
+          "total": 729,
+          "success": 477,
+          "value": 100466.0,
+          "distance": 4950.0,
+          "drv_rat": 2067.3,
+          "drv_cnt": 477,
+          "cust_rat": 2097.7,
+          "cust_cnt": 477
+        },
+        "Prime Plus": {
+          "total": 468,
+          "success": 297,
+          "value": 108824.0,
+          "distance": 2866.0,
+          "drv_rat": 1283.4,
+          "drv_cnt": 297,
+          "cust_rat": 1296.4,
+          "cust_cnt": 297
+        },
+        "eBike": {
+          "total": 254,
+          "success": 150,
+          "value": 13855.0,
+          "distance": 1390.2,
+          "drv_rat": 659.1,
+          "drv_cnt": 150,
+          "cust_rat": 661.9,
+          "cust_cnt": 150
+        },
+        "Prime Sedan": {
+          "total": 532,
+          "success": 317,
+          "value": 100890.0,
+          "distance": 3292.9,
+          "drv_rat": 1386.2,
+          "drv_cnt": 317,
+          "cust_rat": 1375.7,
+          "cust_cnt": 317
+        },
+        "Prime SUV": {
+          "total": 299,
+          "success": 191,
+          "value": 89780.0,
+          "distance": 1978.8,
+          "drv_rat": 832.4,
+          "drv_cnt": 191,
+          "cust_rat": 840.6,
+          "cust_cnt": 191
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 636,
+          "value": 168890.0
+        },
+        "Ola Money": {
+          "count": 139,
+          "value": 33992.0
+        },
+        "UPI": {
+          "count": 921,
+          "value": 240906.0
+        },
+        "Debit Card": {
+          "count": 159,
+          "value": 41306.0
+        },
+        "Credit Card": {
+          "count": 209,
+          "value": 51977.0
+        }
+      },
+      "drv_reasons": {
+        "More than permitted people in there": 117,
+        "The customer was coughing/sick": 116,
+        "Personal & Car related issues": 204,
+        "Customer related issue": 166
+      },
+      "cust_reasons": {
+        "Change of plans": 72,
+        "Driver asked to cancel": 87,
+        "Wrong Address": 43,
+        "AC is not working": 36,
+        "Driver is not moving towards pickup location": 102
+      }
+    },
+    "2026-10-26": {
+      "date": "2026-10-26",
+      "total": 3178,
+      "success": 1992,
+      "driver_cancel": 581,
+      "customer_cancel": 302,
+      "driver_not_found": 303,
+      "value": 487540.0,
+      "distance": 19914.8,
+      "dist_count": 1992,
+      "drv_rat_sum": 8677.3,
+      "drv_rat_cnt": 1992,
+      "cust_rat_sum": 8728.6,
+      "cust_rat_cnt": 1992,
+      "vehicles": {
+        "Auto": {
+          "total": 694,
+          "success": 434,
+          "value": 90326.0,
+          "distance": 4531.2,
+          "drv_rat": 1888.3,
+          "drv_cnt": 434,
+          "cust_rat": 1917.4,
+          "cust_cnt": 434
+        },
+        "Bike": {
+          "total": 493,
+          "success": 309,
+          "value": 35002.0,
+          "distance": 3027.1,
+          "drv_rat": 1343.0,
+          "drv_cnt": 309,
+          "cust_rat": 1345.2,
+          "cust_cnt": 309
+        },
+        "Prime SUV": {
+          "total": 275,
+          "success": 168,
+          "value": 71940.0,
+          "distance": 1566.8,
+          "drv_rat": 724.5,
+          "drv_cnt": 168,
+          "cust_rat": 744.1,
+          "cust_cnt": 168
+        },
+        "Prime Sedan": {
+          "total": 522,
+          "success": 324,
+          "value": 103812.0,
+          "distance": 3485.4,
+          "drv_rat": 1414.4,
+          "drv_cnt": 324,
+          "cust_rat": 1401.0,
+          "cust_cnt": 324
+        },
+        "Mini": {
+          "total": 559,
+          "success": 365,
+          "value": 87934.0,
+          "distance": 3635.1,
+          "drv_rat": 1604.6,
+          "drv_cnt": 365,
+          "cust_rat": 1601.3,
+          "cust_cnt": 365
+        },
+        "Prime Plus": {
+          "total": 400,
+          "success": 246,
+          "value": 84282.0,
+          "distance": 2202.5,
+          "drv_rat": 1071.0,
+          "drv_cnt": 246,
+          "cust_rat": 1074.2,
+          "cust_cnt": 246
+        },
+        "eBike": {
+          "total": 235,
+          "success": 146,
+          "value": 14244.0,
+          "distance": 1466.7,
+          "drv_rat": 631.5,
+          "drv_cnt": 146,
+          "cust_rat": 645.4,
+          "cust_cnt": 146
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 923,
+          "value": 224621.0
+        },
+        "Cash": {
+          "count": 580,
+          "value": 146428.0
+        },
+        "Debit Card": {
+          "count": 155,
+          "value": 38155.0
+        },
+        "Credit Card": {
+          "count": 198,
+          "value": 44961.0
+        },
+        "Ola Money": {
+          "count": 136,
+          "value": 33375.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 213,
+        "More than permitted people in there": 118,
+        "Customer related issue": 153,
+        "The customer was coughing/sick": 97
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 69,
+        "Wrong Address": 50,
+        "AC is not working": 25,
+        "Driver is not moving towards pickup location": 92,
+        "Change of plans": 66
+      }
+    },
+    "2026-10-27": {
+      "date": "2026-10-27",
+      "total": 3192,
+      "success": 2009,
+      "driver_cancel": 575,
+      "customer_cancel": 279,
+      "driver_not_found": 329,
+      "value": 500401.0,
+      "distance": 20389.3,
+      "dist_count": 2009,
+      "drv_rat_sum": 8708.9,
+      "drv_rat_cnt": 2009,
+      "cust_rat_sum": 8800.2,
+      "cust_rat_cnt": 2009,
+      "vehicles": {
+        "Prime Plus": {
+          "total": 434,
+          "success": 273,
+          "value": 103012.0,
+          "distance": 2797.5,
+          "drv_rat": 1168.1,
+          "drv_cnt": 273,
+          "cust_rat": 1192.5,
+          "cust_cnt": 273
+        },
+        "Auto": {
+          "total": 731,
+          "success": 487,
+          "value": 100435.0,
+          "distance": 4975.1,
+          "drv_rat": 2117.2,
+          "drv_cnt": 487,
+          "cust_rat": 2144.9,
+          "cust_cnt": 487
+        },
+        "Mini": {
+          "total": 571,
+          "success": 342,
+          "value": 84639.0,
+          "distance": 3494.0,
+          "drv_rat": 1488.7,
+          "drv_cnt": 342,
+          "cust_rat": 1502.7,
+          "cust_cnt": 342
+        },
+        "Bike": {
+          "total": 434,
+          "success": 277,
+          "value": 32796.0,
+          "distance": 2878.7,
+          "drv_rat": 1204.5,
+          "drv_cnt": 277,
+          "cust_rat": 1206.9,
+          "cust_cnt": 277
+        },
+        "Prime Sedan": {
+          "total": 519,
+          "success": 334,
+          "value": 103043.0,
+          "distance": 3345.8,
+          "drv_rat": 1457.1,
+          "drv_cnt": 334,
+          "cust_rat": 1457.0,
+          "cust_cnt": 334
+        },
+        "Prime SUV": {
+          "total": 258,
+          "success": 146,
+          "value": 61225.0,
+          "distance": 1305.9,
+          "drv_rat": 634.1,
+          "drv_cnt": 146,
+          "cust_rat": 641.1,
+          "cust_cnt": 146
+        },
+        "eBike": {
+          "total": 245,
+          "success": 150,
+          "value": 15251.0,
+          "distance": 1592.3,
+          "drv_rat": 639.2,
+          "drv_cnt": 150,
+          "cust_rat": 655.1,
+          "cust_cnt": 150
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 586,
+          "value": 151781.0
+        },
+        "Debit Card": {
+          "count": 182,
+          "value": 47122.0
+        },
+        "UPI": {
+          "count": 906,
+          "value": 222142.0
+        },
+        "Credit Card": {
+          "count": 195,
+          "value": 47339.0
+        },
+        "Ola Money": {
+          "count": 140,
+          "value": 32017.0
+        }
+      },
+      "drv_reasons": {
+        "The customer was coughing/sick": 97,
+        "Customer related issue": 155,
+        "More than permitted people in there": 111,
+        "Personal & Car related issues": 212
+      },
+      "cust_reasons": {
+        "Change of plans": 61,
+        "Driver is not moving towards pickup location": 76,
+        "Wrong Address": 42,
+        "Driver asked to cancel": 69,
+        "AC is not working": 31
+      }
+    },
+    "2026-10-28": {
+      "date": "2026-10-28",
+      "total": 3211,
+      "success": 2002,
+      "driver_cancel": 585,
+      "customer_cancel": 298,
+      "driver_not_found": 326,
+      "value": 490074.0,
+      "distance": 20160.7,
+      "dist_count": 2002,
+      "drv_rat_sum": 8688.0,
+      "drv_rat_cnt": 2002,
+      "cust_rat_sum": 8788.7,
+      "cust_rat_cnt": 2002,
+      "vehicles": {
+        "Prime SUV": {
+          "total": 269,
+          "success": 168,
+          "value": 74049.0,
+          "distance": 1629.0,
+          "drv_rat": 732.3,
+          "drv_cnt": 168,
+          "cust_rat": 738.6,
+          "cust_cnt": 168
+        },
+        "Prime Sedan": {
+          "total": 492,
+          "success": 290,
+          "value": 87667.0,
+          "distance": 2952.0,
+          "drv_rat": 1258.6,
+          "drv_cnt": 290,
+          "cust_rat": 1266.9,
+          "cust_cnt": 290
+        },
+        "Auto": {
+          "total": 774,
+          "success": 500,
+          "value": 100754.0,
+          "distance": 4906.9,
+          "drv_rat": 2172.2,
+          "drv_cnt": 500,
+          "cust_rat": 2200.7,
+          "cust_cnt": 500
+        },
+        "Bike": {
+          "total": 472,
+          "success": 301,
+          "value": 35168.0,
+          "distance": 3064.6,
+          "drv_rat": 1315.6,
+          "drv_cnt": 301,
+          "cust_rat": 1322.1,
+          "cust_cnt": 301
+        },
+        "Prime Plus": {
+          "total": 392,
+          "success": 246,
+          "value": 90774.0,
+          "distance": 2446.0,
+          "drv_rat": 1069.2,
+          "drv_cnt": 246,
+          "cust_rat": 1075.3,
+          "cust_cnt": 246
+        },
+        "eBike": {
+          "total": 260,
+          "success": 145,
+          "value": 15144.0,
+          "distance": 1553.4,
+          "drv_rat": 613.7,
+          "drv_cnt": 145,
+          "cust_rat": 638.5,
+          "cust_cnt": 145
+        },
+        "Mini": {
+          "total": 552,
+          "success": 352,
+          "value": 86518.0,
+          "distance": 3608.8,
+          "drv_rat": 1526.4,
+          "drv_cnt": 352,
+          "cust_rat": 1546.6,
+          "cust_cnt": 352
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 588,
+          "value": 148315.0
+        },
+        "Credit Card": {
+          "count": 186,
+          "value": 45077.0
+        },
+        "UPI": {
+          "count": 915,
+          "value": 221636.0
+        },
+        "Ola Money": {
+          "count": 140,
+          "value": 32985.0
+        },
+        "Debit Card": {
+          "count": 173,
+          "value": 42061.0
+        }
+      },
+      "drv_reasons": {
+        "Personal & Car related issues": 217,
+        "The customer was coughing/sick": 89,
+        "More than permitted people in there": 121,
+        "Customer related issue": 158
+      },
+      "cust_reasons": {
+        "Change of plans": 50,
+        "Driver is not moving towards pickup location": 89,
+        "Driver asked to cancel": 74,
+        "AC is not working": 35,
+        "Wrong Address": 50
+      }
+    },
+    "2026-10-29": {
+      "date": "2026-10-29",
+      "total": 3183,
+      "success": 1946,
+      "driver_cancel": 591,
+      "customer_cancel": 321,
+      "driver_not_found": 325,
+      "value": 483467.0,
+      "distance": 19348.6,
+      "dist_count": 1946,
+      "drv_rat_sum": 8439.6,
+      "drv_rat_cnt": 1946,
+      "cust_rat_sum": 8537.1,
+      "cust_rat_cnt": 1946,
+      "vehicles": {
+        "Auto": {
+          "total": 712,
+          "success": 444,
+          "value": 88758.0,
+          "distance": 4341.7,
+          "drv_rat": 1930.3,
+          "drv_cnt": 444,
+          "cust_rat": 1943.1,
+          "cust_cnt": 444
+        },
+        "Mini": {
+          "total": 585,
+          "success": 366,
+          "value": 87466.0,
+          "distance": 3562.9,
+          "drv_rat": 1576.5,
+          "drv_cnt": 366,
+          "cust_rat": 1600.3,
+          "cust_cnt": 366
+        },
+        "Prime Sedan": {
+          "total": 508,
+          "success": 300,
+          "value": 86826.0,
+          "distance": 2786.4,
+          "drv_rat": 1299.1,
+          "drv_cnt": 300,
+          "cust_rat": 1323.2,
+          "cust_cnt": 300
+        },
+        "Bike": {
+          "total": 433,
+          "success": 269,
+          "value": 31073.0,
+          "distance": 2720.6,
+          "drv_rat": 1153.4,
+          "drv_cnt": 269,
+          "cust_rat": 1171.5,
+          "cust_cnt": 269
+        },
+        "Prime SUV": {
+          "total": 297,
+          "success": 182,
+          "value": 85803.0,
+          "distance": 1954.5,
+          "drv_rat": 800.3,
+          "drv_cnt": 182,
+          "cust_rat": 804.7,
+          "cust_cnt": 182
+        },
+        "Prime Plus": {
+          "total": 402,
+          "success": 237,
+          "value": 88145.0,
+          "distance": 2396.5,
+          "drv_rat": 1041.7,
+          "drv_cnt": 237,
+          "cust_rat": 1042.2,
+          "cust_cnt": 237
+        },
+        "eBike": {
+          "total": 246,
+          "success": 148,
+          "value": 15396.0,
+          "distance": 1586.0,
+          "drv_rat": 638.3,
+          "drv_cnt": 148,
+          "cust_rat": 652.1,
+          "cust_cnt": 148
+        }
+      },
+      "payments": {
+        "Cash": {
+          "count": 589,
+          "value": 150323.0
+        },
+        "UPI": {
+          "count": 889,
+          "value": 219563.0
+        },
+        "Credit Card": {
+          "count": 171,
+          "value": 42834.0
+        },
+        "Debit Card": {
+          "count": 138,
+          "value": 31930.0
+        },
+        "Ola Money": {
+          "count": 159,
+          "value": 38817.0
+        }
+      },
+      "drv_reasons": {
+        "More than permitted people in there": 119,
+        "The customer was coughing/sick": 93,
+        "Personal & Car related issues": 215,
+        "Customer related issue": 164
+      },
+      "cust_reasons": {
+        "Driver is not moving towards pickup location": 90,
+        "Driver asked to cancel": 60,
+        "Wrong Address": 57,
+        "AC is not working": 37,
+        "Change of plans": 77
+      }
+    },
+    "2026-10-30": {
+      "date": "2026-10-30",
+      "total": 3222,
+      "success": 2019,
+      "driver_cancel": 574,
+      "customer_cancel": 335,
+      "driver_not_found": 294,
+      "value": 510039.0,
+      "distance": 20234.6,
+      "dist_count": 2019,
+      "drv_rat_sum": 8766.6,
+      "drv_rat_cnt": 2019,
+      "cust_rat_sum": 8852.5,
+      "cust_rat_cnt": 2019,
+      "vehicles": {
+        "Bike": {
+          "total": 403,
+          "success": 258,
+          "value": 30825.0,
+          "distance": 2676.7,
+          "drv_rat": 1125.3,
+          "drv_cnt": 258,
+          "cust_rat": 1132.6,
+          "cust_cnt": 258
+        },
+        "Mini": {
+          "total": 572,
+          "success": 353,
+          "value": 84671.0,
+          "distance": 3518.3,
+          "drv_rat": 1536.0,
+          "drv_cnt": 353,
+          "cust_rat": 1545.0,
+          "cust_cnt": 353
+        },
+        "Prime Plus": {
+          "total": 453,
+          "success": 287,
+          "value": 103290.0,
+          "distance": 2758.9,
+          "drv_rat": 1253.5,
+          "drv_cnt": 287,
+          "cust_rat": 1259.6,
+          "cust_cnt": 287
+        },
+        "Prime SUV": {
+          "total": 268,
+          "success": 170,
+          "value": 83303.0,
+          "distance": 1893.7,
+          "drv_rat": 734.9,
+          "drv_cnt": 170,
+          "cust_rat": 749.9,
+          "cust_cnt": 170
+        },
+        "Auto": {
+          "total": 739,
+          "success": 473,
+          "value": 92936.0,
+          "distance": 4618.5,
+          "drv_rat": 2043.4,
+          "drv_cnt": 473,
+          "cust_rat": 2062.9,
+          "cust_cnt": 473
+        },
+        "Prime Sedan": {
+          "total": 519,
+          "success": 330,
+          "value": 100620.0,
+          "distance": 3309.7,
+          "drv_rat": 1429.8,
+          "drv_cnt": 330,
+          "cust_rat": 1452.5,
+          "cust_cnt": 330
+        },
+        "eBike": {
+          "total": 268,
+          "success": 148,
+          "value": 14394.0,
+          "distance": 1458.8,
+          "drv_rat": 643.7,
+          "drv_cnt": 148,
+          "cust_rat": 650.0,
+          "cust_cnt": 148
+        }
+      },
+      "payments": {
+        "Credit Card": {
+          "count": 179,
+          "value": 47547.0
+        },
+        "Cash": {
+          "count": 629,
+          "value": 154923.0
+        },
+        "UPI": {
+          "count": 906,
+          "value": 230348.0
+        },
+        "Ola Money": {
+          "count": 142,
+          "value": 34555.0
+        },
+        "Debit Card": {
+          "count": 163,
+          "value": 42666.0
+        }
+      },
+      "drv_reasons": {
+        "Customer related issue": 144,
+        "Personal & Car related issues": 209,
+        "The customer was coughing/sick": 99,
+        "More than permitted people in there": 122
+      },
+      "cust_reasons": {
+        "Driver asked to cancel": 87,
+        "AC is not working": 40,
+        "Wrong Address": 56,
+        "Driver is not moving towards pickup location": 79,
+        "Change of plans": 73
+      }
+    },
+    "2026-10-31": {
+      "date": "2026-10-31",
+      "total": 3215,
+      "success": 2021,
+      "driver_cancel": 569,
+      "customer_cancel": 308,
+      "driver_not_found": 317,
+      "value": 510673.0,
+      "distance": 20475.1,
+      "dist_count": 2021,
+      "drv_rat_sum": 8786.1,
+      "drv_rat_cnt": 2021,
+      "cust_rat_sum": 8889.1,
+      "cust_rat_cnt": 2021,
+      "vehicles": {
+        "Auto": {
+          "total": 713,
+          "success": 439,
+          "value": 89439.0,
+          "distance": 4383.4,
+          "drv_rat": 1918.9,
+          "drv_cnt": 439,
+          "cust_rat": 1929.4,
+          "cust_cnt": 439
+        },
+        "Bike": {
+          "total": 473,
+          "success": 299,
+          "value": 34519.0,
+          "distance": 3012.0,
+          "drv_rat": 1291.0,
+          "drv_cnt": 299,
+          "cust_rat": 1318.7,
+          "cust_cnt": 299
+        },
+        "Prime Plus": {
+          "total": 415,
+          "success": 271,
+          "value": 102046.0,
+          "distance": 2783.0,
+          "drv_rat": 1180.5,
+          "drv_cnt": 271,
+          "cust_rat": 1185.8,
+          "cust_cnt": 271
+        },
+        "Mini": {
+          "total": 584,
+          "success": 367,
+          "value": 89191.0,
+          "distance": 3597.8,
+          "drv_rat": 1602.0,
+          "drv_cnt": 367,
+          "cust_rat": 1629.0,
+          "cust_cnt": 367
+        },
+        "Prime SUV": {
+          "total": 284,
+          "success": 181,
+          "value": 80730.0,
+          "distance": 1814.8,
+          "drv_rat": 780.4,
+          "drv_cnt": 181,
+          "cust_rat": 794.1,
+          "cust_cnt": 181
+        },
+        "Prime Sedan": {
+          "total": 509,
+          "success": 316,
+          "value": 99425.0,
+          "distance": 3306.4,
+          "drv_rat": 1369.0,
+          "drv_cnt": 316,
+          "cust_rat": 1386.2,
+          "cust_cnt": 316
+        },
+        "eBike": {
+          "total": 237,
+          "success": 148,
+          "value": 15323.0,
+          "distance": 1577.7,
+          "drv_rat": 644.3,
+          "drv_cnt": 148,
+          "cust_rat": 645.9,
+          "cust_cnt": 148
+        }
+      },
+      "payments": {
+        "UPI": {
+          "count": 912,
+          "value": 232794.0
+        },
+        "Cash": {
+          "count": 609,
+          "value": 158815.0
+        },
+        "Ola Money": {
+          "count": 147,
+          "value": 36530.0
+        },
+        "Credit Card": {
+          "count": 204,
+          "value": 47094.0
+        },
+        "Debit Card": {
+          "count": 149,
+          "value": 35440.0
+        }
+      },
+      "drv_reasons": {
+        "The customer was coughing/sick": 86,
+        "Customer related issue": 182,
+        "Personal & Car related issues": 204,
+        "More than permitted people in there": 97
+      },
+      "cust_reasons": {
+        "Wrong Address": 51,
+        "Change of plans": 68,
+        "Driver is not moving towards pickup location": 83,
+        "Driver asked to cancel": 69,
+        "AC is not working": 37
+      }
+    }
+  },
+  "top_customers": [
+    {
+      "id": "CID134314",
+      "rides": 7,
+      "value": 3692.0
+    },
+    {
+      "id": "CID123602",
+      "rides": 10,
+      "value": 3536.0
+    },
+    {
+      "id": "CID105192",
+      "rides": 5,
+      "value": 3299.0
+    },
+    {
+      "id": "CID125947",
+      "rides": 3,
+      "value": 2851.0
+    },
+    {
+      "id": "CID132681",
+      "rides": 6,
+      "value": 2826.0
+    },
+    {
+      "id": "CID102153",
+      "rides": 8,
+      "value": 2787.0
+    },
+    {
+      "id": "CID111447",
+      "rides": 4,
+      "value": 2746.0
+    },
+    {
+      "id": "CID103692",
+      "rides": 5,
+      "value": 2727.0
+    },
+    {
+      "id": "CID127908",
+      "rides": 5,
+      "value": 2685.0
+    },
+    {
+      "id": "CID104720",
+      "rides": 4,
+      "value": 2684.0
+    }
+  ],
+  "top_pickups": [
+    {
+      "location": "Vijayanagar",
+      "total": 2148,
+      "success": 1325,
+      "value": 333237.0
+    },
+    {
+      "location": "Marathahalli",
+      "total": 2112,
+      "success": 1296,
+      "value": 323249.0
+    },
+    {
+      "location": "Silk Board",
+      "total": 2088,
+      "success": 1276,
+      "value": 320424.0
+    },
+    {
+      "location": "Basavanagudi",
+      "total": 2065,
+      "success": 1255,
+      "value": 318387.0
+    },
+    {
+      "location": "Sahakara Nagar",
+      "total": 2062,
+      "success": 1250,
+      "value": 317032.0
+    },
+    {
+      "location": "Cunningham Road",
+      "total": 2057,
+      "success": 1299,
+      "value": 323903.0
+    },
+    {
+      "location": "KR Puram",
+      "total": 2049,
+      "success": 1292,
+      "value": 337089.0
+    },
+    {
+      "location": "Basaveshwaranagar",
+      "total": 2046,
+      "success": 1299,
+      "value": 330312.0
+    },
+    {
+      "location": "Ulsoor",
+      "total": 2045,
+      "success": 1263,
+      "value": 315348.0
+    },
+    {
+      "location": "Banaswadi",
+      "total": 2042,
+      "success": 1253,
+      "value": 307587.0
+    }
+  ],
+  "hours": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

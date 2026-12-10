@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Ola Bengaluru Ride Telemetry Console
+   Graphite Ramp + Chartreuse Accent (#a3e635) | Unslop & MotionSites Design
+   ========================================================================== */
+
+.ola-console {
+  --ola-rail: #0f0f10;
+  --ola-bg: #141415;
+  --ola-card: #19191b;
+  --ola-raised: #232325;
+  --ola-hairline: rgba(237, 237, 237, 0.08);
+  --ola-hairline-strong: rgba(237, 237, 237, 0.16);
+  --ola-text-primary: #ededed;
+  --ola-text-secondary: #a1a1a6;
+  --ola-text-muted: #85858b;
+  --ola-accent: #a3e635;
+  --ola-positive: #4cc38a;
+  --ola-negative: #e5484d;
+  --ola-warning: #d99b26;
+  --ola-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  background-color: var(--ola-bg);
+  border: 1px solid var(--ola-hairline-strong);
+  border-radius: 16px;
+  color: var(--ola-text-primary);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.ola-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.ola-rail {
+  background-color: var(--ola-rail);
+  border-color: var(--ola-hairline);
+}
+
+.ola-card {
+  background-color: var(--ola-card);
+  border: 1px solid var(--ola-hairline);
+  border-radius: 12px;
+  transition: border-color 150ms var(--ola-ease), background-color 150ms var(--ola-ease);
+}
+
+.ola-card-interactive:hover {
+  border-color: var(--ola-hairline-strong);
+}
+
+.ola-nav-btn {
+  position: relative;
+  height: 36px;
+  border-radius: 8px;
+  color: var(--ola-text-secondary);
+  transition: background-color 150ms var(--ola-ease), color 150ms var(--ola-ease);
+}
+
+.ola-nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.04);
+  color: var(--ola-text-primary);
+}
+
+.ola-nav-btn.is-active {
+  background-color: var(--ola-raised);
+  color: var(--ola-text-primary);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.ola-nav-btn.is-active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  border-radius: 2px;
+  background-color: var(--ola-accent);
+}
+
+.ola-nav-btn.is-active svg {
+  color: var(--ola-accent);
+}
+
+.ola-control {
+  background-color: var(--ola-raised);
+  border: 1px solid var(--ola-hairline);
+  border-radius: 8px;
+  color: var(--ola-text-primary);
+  transition: border-color 150ms var(--ola-ease), background-color 150ms var(--ola-ease);
+}
+
+.ola-control:hover {
+  border-color: var(--ola-hairline-strong);
+}
+
+.ola-control:focus-visible {
+  outline: none;
+  border-color: var(--ola-accent);
+}
+
+.ola-console select option {
+  background-color: #19191b;
+  color: #ededed;
+}
+
+.ola-no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.ola-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.ola-preset-btn {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ola-text-secondary);
+  transition: background-color 150ms var(--ola-ease), color 150ms var(--ola-ease);
+}
+
+.ola-preset-btn:hover {
+  color: var(--ola-text-primary);
+}
+
+.ola-preset-btn.is-active {
+  background-color: var(--ola-raised);
+  color: var(--ola-text-primary);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.ola-cta-accent {
+  background-color: var(--ola-accent);
+  color: #0f0f10;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: opacity 150ms var(--ola-ease), transform 150ms var(--ola-ease);
+}
+
+.ola-cta-accent:hover {
+  opacity: 0.92;
+}
+
+.ola-cta-accent:active {
+  transform: scale(0.98);
+}
+
+.ola-page-panel {
+  animation: olaPanelEnter 240ms var(--ola-ease) forwards;
+}
+
+@keyframes olaPanelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Table row interaction */
+.ola-table-row {
+  border-bottom: 1px solid var(--ola-hairline);
+  transition: background-color 140ms var(--ola-ease);
+}
+
+.ola-table-row:last-child {
+  border-bottom: none;
+}
+
+.ola-table-row:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.ola-table-row.is-selected {
+  background-color: var(--ola-raised);
+}
+
+/* Donut segment hover */
+.ola-donut-seg {
+  cursor: pointer;
+  transition: opacity 160ms var(--ola-ease), stroke-width 160ms var(--ola-ease);
+}
+
+/* Bar fill transition */
+.ola-bar-fill {
+  transition: transform 320ms var(--ola-ease);
+  transform-origin: left center;
+}

@@ -1,6 +1,6 @@
 """Portfolio content configuration for Shreyansh Sahu.
 
-Centralized dataset with personal details, projects (DocuMind & Expenses Tracker), skills, and education.
+Centralized dataset with personal details, projects (DocuMind, Expenses Tracker & Ola Dashboard), skills, and education.
 """
 
 PORTFOLIO_DATA = {
@@ -71,7 +71,7 @@ PORTFOLIO_DATA = {
                 "vector search indexing in PostgreSQL via pgvector, and grounded conversational "
                 "assistance with verifiable page-level citations."
             ),
-            "preview_image": "/assets/images/documind-preview.svg",
+            "preview_image": "/assets/images/documind-preview.png",
             "live_url": "https://docu-mind-dun.vercel.app",
             "github_url": "https://github.com/shadow190202/DocuMind",
             "highlights": [
@@ -142,13 +142,78 @@ PORTFOLIO_DATA = {
                 {"label": "Analytics Visuals", "value": "Recharts Dynamic Spending Charts"},
                 {"label": "Component Library", "value": "Modular Tailwind CSS Architecture"}
             ]
+        },
+        {
+            "id": "ola-dashboard",
+            "title": "Ola Ride Bookings Dashboard — Bengaluru Mobility Telemetry",
+            "category": "Business Intelligence / Interactive Analytics",
+            "featured": True,
+            "badge": "Interactive Power BI",
+            "summary": (
+                "An interactive 5-page Power BI analytics report rebuilt as a live web telemetry console analyzing "
+                "100,000 Bengaluru ride bookings (Oct 2026). Explores booking outcomes, 7 vehicle tiers, "
+                "₹15.67M revenue flows, cancellation root causes, and driver/customer ratings."
+            ),
+            "preview_image": "/assets/images/ola-dashboard-preview.png",
+            "live_url": "/ola-dashboard",
+            "github_url": "https://github.com/shadow190202/Ola-Dashboard",
+            "highlights": [
+                "Modelled 100,000 Bengaluru ride-hailing records across 20 attributes (booking status, vehicle fleet, payment methods, VTAT/CTAT, fares, and ratings) from Excel via Power Query into Power BI Desktop.",
+                "Structured a 5-page report architecture (Overall, Vehicle Type, Revenue, Cancellation, Ratings) unified by synchronized date slicers and left-rail navigation actions.",
+                "Authored DAX measures including dynamic cancellation percentages and vehicle-tier revenue aggregations tracking ₹15.67M in total booking value across 50 Bengaluru pickup zones.",
+                "Identified operational bottlenecks showing 62% ride completion, driver cancellations (18%) outpacing customer cancellations (10%), and UPI leading payments at ~45% share.",
+                "Ported the complete 5-page Power BI experience directly into this portfolio as a live interactive web console with real-time date slicing, vehicle filtering, and chart scrubbing."
+            ],
+            "tags": [
+                "Power BI Desktop",
+                "DAX Measures",
+                "Power Query",
+                "Microsoft Excel",
+                "Data Modeling",
+                "Interactive Web BI",
+                "FastAPI"
+            ],
+            "architecture_specs": [
+                {"label": "Dataset Scale", "value": "100,000 Bookings x 20 Columns (Oct 2026)"},
+                {"label": "Report Architecture", "value": "5 Synchronized Pages (Overall, Vehicle, Revenue, Cancel, Ratings)"},
+                {"label": "Source Artifacts", "value": "ola-dashboard.pbix / .pbit + Bengaluru_Ride_Bookings.xlsx"},
+                {"label": "Business Measures", "value": "DAX Cancel_percentage, Avg Fare (₹252.76), Avg Distance (10.08 km)"},
+                {"label": "Geographic Coverage", "value": "50 Bengaluru Pickup Zones (Vijayanagar, Marathahalli, Silk Board)"},
+                {"label": "Web Porting", "value": "Live Interactive Telemetry Console at /ola-dashboard"}
+            ]
         }
     ],
     "skills": [
         {
-            "group": "AI & Machine Learning",
+            "group": "BI, Data Analytics & Excel",
+            "icon": "chart",
+            "skills": [
+                "Microsoft Power BI (Power Query, DAX, PBIR)",
+                "KPI Dashboards & MIS Reporting",
+                "Microsoft Excel (Pivot Tables, XLOOKUP, Macros)",
+                "Data Cleaning & Wrangling",
+                "Exploratory Data Analysis (EDA)",
+                "Basic Statistics & Recharts"
+            ]
+        },
+        {
+            "group": "SQL, Backend & Databases",
+            "icon": "server",
+            "skills": [
+                "SQL & Relational Schema Design",
+                "PostgreSQL (Neon Serverless & pgvector)",
+                "B-Tree Indexing & Financial Precision",
+                "Node.js & Drizzle ORM",
+                "RESTful APIs Architecture",
+                "Server-Side RBAC & Security"
+            ]
+        },
+        {
+            "group": "Python & AI Engineering",
             "icon": "brain",
             "skills": [
+                "Python (Pandas, NumPy, Matplotlib)",
+                "OOP & Structured File Handling",
                 "Retrieval-Augmented Generation (RAG)",
                 "Semantic & Cosine Search (<=>)",
                 "Document Summarization & Analytics",
@@ -156,65 +221,51 @@ PORTFOLIO_DATA = {
             ]
         },
         {
-            "group": "Backend & Databases",
-            "icon": "server",
-            "skills": [
-                "Node.js",
-                "PostgreSQL & pgvector",
-                "Drizzle ORM",
-                "Python",
-                "RESTful APIs Architecture",
-                "Server-Side RBAC & Security"
-            ]
-        },
-        {
-            "group": "Frontend Engineering",
+            "group": "Frontend, Tools & Core CS",
             "icon": "layout",
             "skills": [
-                "Next.js (App Router)",
-                "React.js",
-                "Tailwind CSS",
-                "JavaScript (ES6+)",
-                "HTML5 & CSS3",
-                "Responsive Web Design"
-            ]
-        },
-        {
-            "group": "Tools, DevOps & Core CS",
-            "icon": "cloud",
-            "skills": [
-                "Docker",
-                "Git & GitHub",
-                "Clerk Auth",
-                "Vercel Deployment",
-                "Postman & VS Code",
-                "OOP, DBMS & OS Fundamentals",
-                "Computer Networks & Web Security"
+                "Next.js (App Router) & React.js",
+                "Tailwind CSS & JavaScript (ES6+)",
+                "HTML5, CSS3 & Responsive Design",
+                "Docker, Git & GitHub",
+                "Clerk Auth & Vercel Deployment",
+                "OOP, DBMS, OS & Networks"
             ]
         }
     ],
     "experience": [
         {
-            "role": "Python Intern",
+            "role": "Data Analytics Intern",
+            "company": "3Skill Training (3Skill Edtech Pvt. Ltd.)",
+            "location": "Remote",
+            "duration": "Jul 2026 — Sep 2026",
+            "type": "2 Months Internship",
+            "bullets": [
+                "Completed a 2-month remote, project-based Data Analytics internship focused on applied analytical workflows (completed 05 Sep 2026; Certificate ID: ID-INTERN262688).",
+                "Performed data cleaning, exploratory data analysis, and dashboard visualization tasks using SQL, Power BI, Microsoft Excel, and Python."
+            ],
+            "tags": ["SQL", "Power BI", "Microsoft Excel", "Python", "Data Cleaning"]
+        },
+        {
+            "role": "Python Development Trainee",
             "company": "Ypsilon IT Solutions Pvt. Ltd.",
             "location": "Bhopal, India",
             "duration": "May 2025",
-            "type": "Internship",
+            "type": "7-Day College Workshop",
             "bullets": [
-                "Completed hands-on Python development training focused on scripting, debugging, and logical problem-solving using clean coding practices.",
-                "Developed Python programs to strengthen programming fundamentals while applying modular design and debugging techniques.",
-                "Collaborated with mentors during practical development exercises, enhancing analytical thinking and software development skills."
+                "Completed hands-on Python training covering object-oriented programming (OOP), control structures, and modular script architecture.",
+                "Built Python utility scripts for structured data handling and file manipulation, and solved algorithmic problem sets under mentor guidance."
             ],
-            "tags": ["Python", "Scripting", "Debugging", "Modular Design", "Problem Solving"]
+            "tags": ["Python", "OOP", "Structured Data Handling", "File Manipulation"]
         }
     ],
     "education": [
         {
             "degree": "Master of Computer Applications (MCA)",
             "institution": "Lakshmi Narain College of Technology, Bhopal",
-            "duration": "2024 — Present",
+            "duration": "2024 — Jul 2026",
             "score": "CGPA: 7.70",
-            "highlights": "Focused on Advanced Web Engineering, Distributed Systems, Database Management, and Artificial Intelligence."
+            "highlights": "Completed July 2026. Focused on Advanced Web Engineering, Distributed Systems, Database Management, and Artificial Intelligence."
         },
         {
             "degree": "Bachelor of Science (Computer Science)",
@@ -226,9 +277,14 @@ PORTFOLIO_DATA = {
     ],
     "certifications": [
         {
-            "title": "Python Internship Certification",
-            "issuer": "Ypsilon IT Solutions Pvt. Ltd.",
-            "description": "Certified completion of hands-on Python programming, debugging, and software development methodologies."
+            "title": "2-Month Internship in Data Analytics",
+            "issuer": "3Skill Training (3Skill Edtech Pvt. Ltd.) · 05 Sep 2026",
+            "description": "Certificate ID: ID-INTERN262688 — Applied data cleaning, exploratory analysis, and BI dashboard visualization across SQL, Power BI, Excel, and Python."
+        },
+        {
+            "title": "7-Day Hands-On Python Development Workshop",
+            "issuer": "Ypsilon IT Solutions Pvt. Ltd. · May 2025",
+            "description": "Certified completion of hands-on Python programming, OOP, structured data handling, and file manipulation."
         }
     ]
 }

@@ -306,3 +306,420 @@ code, pre, .font-mono {
 #preloader-progress-bar {
   transition: width 0.25s linear;
 }
+
+/* ==========================================================================
+   Motion-Style Radial Quick Navigation Menu
+   ========================================================================== */
+.radial-hub-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 70;
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0b0f19;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.24s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.radial-hub-fab:hover {
+  transform: scale(1.08);
+  background: #e2e8f0;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+}
+
+.radial-hub-fab:active {
+  transform: scale(0.92);
+}
+
+.radial-hub-plus {
+  transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.radial-hub-fab.is-open .radial-hub-plus,
+.radial-hub-plus.is-open {
+  transform: rotate(45deg);
+}
+
+.radial-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.radial-overlay.is-visible {
+  opacity: 1;
+}
+
+.radial-overlay.hidden {
+  display: none;
+}
+
+.radial-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(6, 9, 16, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.radial-stage {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.radial-orbit-ring {
+  position: absolute;
+  width: 204px;
+  height: 204px;
+  border-radius: 9999px;
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.75);
+  transition: opacity 0.3s ease, transform 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.radial-overlay.is-visible .radial-orbit-ring {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.radial-center-hub {
+  position: relative;
+  z-index: 5;
+  width: 52px;
+  height: 52px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0b0f19;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transform: scale(0.6);
+  transition: transform 0.34s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.18s ease;
+}
+
+.radial-overlay.is-visible .radial-center-hub {
+  transform: scale(1);
+}
+
+.radial-center-hub:hover {
+  transform: scale(1.08);
+  background: #e2e8f0;
+}
+
+.radial-center-hub:active {
+  transform: scale(0.92);
+}
+
+.radial-item {
+  --rx: 0px;
+  --ry: 0px;
+  --delay: 0ms;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  opacity: 0;
+  transform: translate(-50%, -50%) translate(0px, 0px) scale(0.25);
+  transition:
+    transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1) var(--delay),
+    opacity 0.24s ease var(--delay);
+  will-change: transform, opacity;
+}
+
+.radial-overlay.is-visible .radial-item {
+  opacity: 1;
+  transform: translate(-50%, -50%) translate(var(--rx), var(--ry)) scale(1);
+}
+
+.radial-overlay.is-closing .radial-item {
+  opacity: 0;
+  transform: translate(-50%, -50%) translate(0px, 0px) scale(0.35);
+  transition:
+    transform 0.18s cubic-bezier(0.4, 0, 1, 1) 0ms,
+    opacity 0.16s ease 0ms;
+}
+
+.radial-item-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 9999px;
+  background: #191c24;
+  color: #ededed;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.radial-item:hover .radial-item-circle,
+.radial-item:focus-visible .radial-item-circle {
+  transform: scale(1.14);
+  background: #ffffff;
+  color: #0b0f19;
+  border-color: #ffffff;
+}
+
+.radial-item:active .radial-item-circle {
+  transform: scale(0.92);
+}
+
+.radial-item.is-active .radial-item-circle {
+  border-color: #a3e635;
+  box-shadow: 0 0 0 2px rgba(163, 230, 53, 0.25), 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.radial-item-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  line-height: 1;
+  color: #e2e8f0;
+  background: rgba(15, 18, 26, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 3px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.radial-readout {
+  position: absolute;
+  bottom: -44px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: rgba(18, 22, 32, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+  text-align: center;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+@media (max-width: 480px) {
+  .radial-hub-fab {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .radial-orbit-ring {
+    width: 174px;
+    height: 174px;
+  }
+
+  .radial-item-circle {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* ==========================================================================
+   Motion-Style Custom Content Cursor (Pointer-Fine Only)
+   ========================================================================== */
+.custom-cursor {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor * {
+    cursor: none !important;
+  }
+
+  html.has-custom-cursor input,
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor select {
+    cursor: auto !important;
+  }
+
+  .custom-cursor {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 99990;
+    width: 14px;
+    height: 14px;
+    border-radius: 9999px;
+    background-color: #ffffff;
+    color: #0b0f19;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    opacity: 0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    will-change: transform, width, height, opacity;
+    transition:
+      width 240ms cubic-bezier(0.22, 1, 0.36, 1),
+      height 240ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 180ms ease,
+      color 180ms ease,
+      border-color 180ms ease,
+      opacity 160ms ease;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+
+  .custom-cursor.is-visible {
+    opacity: 1;
+  }
+
+  .custom-cursor.is-hidden-input {
+    opacity: 0 !important;
+  }
+
+  .custom-cursor.is-hover {
+    width: 28px;
+    height: 28px;
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+
+  .custom-cursor.is-pill {
+    height: 34px;
+    padding: 0 14px;
+    background-color: #ffffff;
+    color: #0b0f19;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+  }
+
+  .custom-cursor.is-pill.is-accent {
+    background-color: #a3e635;
+    color: #0f0f10;
+    border-color: #a3e635;
+  }
+
+  .custom-cursor.is-pill.is-dark {
+    background-color: #0b0f19;
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+
+  .custom-cursor-content {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    opacity: 0;
+    transform: scale(0.85);
+    transition: opacity 160ms ease, transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .custom-cursor.is-pill .custom-cursor-content {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ==========================================================================
+   Motion Curtains (.motion-curtains / .motion-curtain)
+   ========================================================================== */
+html.motion-curtain-arriving #preloader-curtain {
+  display: none !important;
+}
+
+html.motion-curtain-arriving body {
+  overflow: auto !important;
+}
+
+html.motion-curtain-arriving::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 99994;
+  background-color: #0b0e16;
+  pointer-events: none;
+}
+
+.motion-curtains {
+  position: fixed;
+  inset: 0;
+  z-index: 99995;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.motion-curtains::backdrop {
+  display: none;
+}
+
+.motion-curtains.is-scoped {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 40;
+  border-radius: inherit;
+}
+
+.motion-curtain {
+  position: absolute;
+  background-color: #0b0e16;
+  will-change: transform, opacity, clip-path;
+  pointer-events: none;
+}
+
+.motion-curtain-strip {
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.motion-curtain-blind {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.motion-curtain-door {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}

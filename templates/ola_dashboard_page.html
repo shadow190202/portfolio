@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+<link rel="stylesheet" href="/static/css/ola_dashboard.css?v={{ asset_version }}">
+
+<div class="pt-28 pb-20 relative">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Top Breadcrumb & Context Header -->
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+      <div class="flex items-center gap-4">
+        <a href="/#projects" class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-300 hover:text-white transition-colors">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <path d="m12 19-7-7 7-7"></path>
+          </svg>
+          <span>Back to portfolio</span>
+        </a>
+        <span class="text-slate-600">/</span>
+        <span class="text-xs font-mono text-slate-400">Ola Ride Bookings Power BI</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="/projects#ola-dashboard" class="px-3 py-1.5 rounded-lg bg-[#19191b] border border-white/10 text-xs font-medium text-slate-300 hover:text-white transition-colors">
+          Architecture specs
+        </a>
+        <a href="https://github.com/shadow190202/Ola-Dashboard" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-[#232325] border border-white/15 text-xs font-medium text-white hover:border-white/30 transition-colors">
+          GitHub (.pbix / .pbit)
+        </a>
+      </div>
+    </div>
+
+    <!-- Page Intro -->
+    <div class="mb-6">
+      <h1 class="font-heading text-2xl sm:text-3xl font-semibold text-white tracking-tight">
+        Ola Bengaluru Ride Bookings — Interactive Telemetry
+      </h1>
+      <p class="text-sm text-slate-400 mt-1.5 max-w-3xl">
+        Interactive web implementation of Shreyansh Sahu's 5-page Power BI report analyzing 100,000 ride bookings across Bengaluru (Oct 1 – Oct 31, 2026). Use the left rail to switch report pages and top slicers to filter dates and vehicle tiers.
+      </p>
+    </div>
+
+    <!-- Full Interactive Power BI Console -->
+    {% include "components/ola_console.html" %}
+
+  </div>
+</div>
+
+<script src="/static/js/ola_dashboard.js?v={{ asset_version }}"></script>
+{% endblock %}

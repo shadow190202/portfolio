@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
 {% block content %}
+<link rel="stylesheet" href="/static/css/ola_dashboard.css?v={{ asset_version }}">
 <div class="pt-32 pb-24 relative overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     
@@ -60,8 +61,8 @@
 
           <div class="flex items-center gap-3">
             {% if project.live_url and project.live_url != project.github_url %}
-            <a href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2">
-              <span>Launch Live App</span>
+            <a href="{{ project.live_url }}" {% if project.live_url.startswith('http') %}target="_blank" rel="noopener noreferrer"{% endif %} class="btn-primary px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2">
+              <span>{% if project.id == 'ola-dashboard' %}Open Interactive Dashboard{% else %}Launch Live App{% endif %}</span>
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
               </svg>
@@ -86,8 +87,36 @@
           {{ project.summary }}
         </p>
 
-        <!-- Full Mockup Illustration -->
-        <div class="mb-10 rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-slate-950/80">
+        <!-- Full Interactive Console (for Ola) or Mockup Illustration -->
+        {% if project.id == 'ola-dashboard' %}
+        <div class="mb-10 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="text-xs font-mono text-slate-400">
+              Interactive Power BI Console · Switch report pages and filter 100,000 Bengaluru bookings live
+            </div>
+          </div>
+
+          {% include "components/ola_console.html" %}
+
+          <details class="rounded-xl border border-white/10 bg-slate-950/60 p-4">
+            <summary class="text-xs font-mono text-slate-300 cursor-pointer hover:text-white select-none">
+              View original Power BI Desktop (.pbix) screenshot
+            </summary>
+            <div class="mt-4 rounded-lg overflow-hidden border border-white/10 bg-slate-950/80">
+              <img
+                src="{{ project.preview_image }}"
+                alt="{{ project.title }} Power BI Desktop Screenshot"
+                class="w-full h-auto block"
+                loading="lazy"
+              >
+            </div>
+          </details>
+        </div>
+        {% else %}
+        <div
+          class="mb-10 rounded-xl overflow-hidden border border-white/10 shadow-2xl bg-slate-950/80"
+          data-cursor="{% if project.id == 'documind' %}DocuMind RAG{% else %}Expenses UI{% endif %}"
+        >
           <img 
             src="{{ project.preview_image }}" 
             alt="{{ project.title }} Interface" 
@@ -95,6 +124,7 @@
             loading="lazy"
           >
         </div>
+        {% endif %}
 
         <!-- Implementation Highlights -->
         <div class="mb-12">
@@ -167,4 +197,5 @@
 
   </div>
 </div>
+<script src="/static/js/ola_dashboard.js?v={{ asset_version }}"></script>
 {% endblock %}

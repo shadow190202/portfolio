@@ -27,7 +27,7 @@
             </div>
             <div>
               <div class="text-xs text-slate-400 font-mono">Email Address</div>
-              <a href="mailto:{{ data.profile.email }}" class="text-sm font-semibold text-white hover:text-slate-300 transition-colors">
+              <a href="mailto:{{ data.profile.email }}" data-cursor="Send email" class="text-sm font-semibold text-white hover:text-slate-300 transition-colors">
                 {{ data.profile.email }}
               </a>
             </div>
@@ -42,7 +42,7 @@
             </div>
             <div>
               <div class="text-xs text-slate-400 font-mono">Phone &amp; WhatsApp</div>
-              <a href="tel:{{ data.profile.phone }}" class="text-sm font-semibold text-white hover:text-slate-300 transition-colors">
+              <a href="tel:{{ data.profile.phone }}" data-cursor="Call / WhatsApp" class="text-sm font-semibold text-white hover:text-slate-300 transition-colors">
                 {{ data.profile.phone }}
               </a>
             </div>

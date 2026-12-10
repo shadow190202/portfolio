@@ -96,7 +96,7 @@
 
       <!-- Right Column: Developer Portrait Cutout -->
       <div class="lg:col-span-5 flex justify-center items-center relative reveal-on-scroll">
-        <div class="hero-portrait-container max-w-[380px] sm:max-w-[420px] w-full">
+        <div class="hero-portrait-container max-w-[380px] sm:max-w-[420px] w-full" data-cursor="Shreyansh Sahu">
           <!-- Ambient Halo Light behind image -->
           <div class="hero-portrait-glow"></div>
 
@@ -131,6 +131,7 @@
       <a 
         href="{{ item.link }}" 
         {% if item.is_external %}target="_blank" rel="noopener noreferrer"{% endif %} 
+        data-cursor="{{ item.link_text }}"
         class="glass-panel p-6 card-interactive flex flex-col justify-between border-white/10 hover:border-white/30 transition-all duration-300 group reveal-on-scroll stagger-{{ loop.index }}"
       >
         <div>

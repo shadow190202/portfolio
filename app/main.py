@@ -12,6 +12,7 @@ from pydantic import BaseModel, EmailStr
 
 from app.config import settings
 from app.data import PORTFOLIO_DATA
+from app.ola_service import load_ola_cube, query_ola_analytics
 
 app = FastAPI(
     title=settings.APP_NAME,
@@ -38,6 +39,31 @@ if settings.STATIC_DIR.exists():
 templates = Jinja2Templates(directory=str(settings.TEMPLATES_DIR))
 
 
+def _compute_asset_version() -> str:
+    """Compute a deterministic cache-busting version from static asset mtimes."""
+    try:
+        mtimes = [
+            int(p.stat().st_mtime)
+            for p in settings.STATIC_DIR.rglob("*")
+            if p.is_file()
+        ]
+        return str(max(mtimes)) if mtimes else "1"
+    except Exception:
+        return "1"
+
+
+templates.env.globals["asset_version"] = _compute_asset_version()
+
+
+@app.middleware("http")
+async def add_static_cache_headers(request: Request, call_next):
+    """Ensure static CSS/JS updates revalidate immediately in browsers."""
+    response = await call_next(request)
+    if request.url.path.startswith("/static/"):
+        response.headers["Cache-Control"] = "public, max-age=0, must-revalidate"
+    return response
+
+
 class ContactMessage(BaseModel):
     name: str
     email: EmailStr
@@ -59,6 +85,41 @@ async def home(request: Request):
     )
 
 
+@app.get("/ola-dashboard", response_class=HTMLResponse)
+async def ola_dashboard_page(request: Request):
+    """Render the full-viewport interactive Ola Power BI analytics console."""
+    return templates.TemplateResponse(
+        request=request,
+        name="ola_dashboard_page.html",
+        context={
+            "data": PORTFOLIO_DATA,
+            "ola_cube": load_ola_cube(),
+            "ola_initial": query_ola_analytics(),
+            "year": datetime.now(timezone.utc).year,
+            "is_home": False,
+            "show_expand_link": False,
+            "skip_preloader": True,
+        },
+    )
+
+
+@app.get("/api/ola-analytics")
+async def get_ola_analytics(
+    start_date: Optional[str] = None,
+    end_date: Optional[str] = None,
+    vehicle_type: Optional[str] = None,
+):
+    """Return aggregated Bengaluru ride bookings telemetry for interactive filtering."""
+    return {
+        "success": True,
+        "analytics": query_ola_analytics(
+            start_date=start_date,
+            end_date=end_date,
+            vehicle_type=vehicle_type,
+        ),
+    }
+
+
 @app.get("/projects", response_class=HTMLResponse)
 @app.get("/project", response_class=HTMLResponse)
 async def projects_detail_page(request: Request):
@@ -68,8 +129,11 @@ async def projects_detail_page(request: Request):
         name="projects_page.html",
         context={
             "data": PORTFOLIO_DATA,
+            "ola_cube": load_ola_cube(),
+            "ola_initial": query_ola_analytics(),
             "year": datetime.now(timezone.utc).year,
             "is_home": False,
+            "show_expand_link": True,
         },
     )
 

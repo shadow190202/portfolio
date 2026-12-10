@@ -13,7 +13,7 @@
       </div>
       
       <div class="flex items-center gap-4">
-        <a href="/projects" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl glass-panel text-xs sm:text-sm font-semibold text-slate-200 hover:text-white border border-white/15 hover:border-white/30 transition-all shadow-md group">
+        <a href="/projects" data-cursor="All case studies" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl glass-panel text-xs sm:text-sm font-semibold text-slate-200 hover:text-white border border-white/15 hover:border-white/30 transition-all shadow-md group">
           <span>View All in Full Detail</span>
           <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
@@ -22,14 +22,18 @@
       </div>
     </div>
 
-    <!-- Compact Projects Grid (2 Columns) -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <!-- Compact Projects Grid (3 Columns on Desktop) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {% for project in data.projects %}
       <div class="glass-panel p-6 sm:p-7 card-interactive flex flex-col justify-between border-white/10 hover:border-white/25 transition-all duration-300 group reveal-on-scroll stagger-{{ loop.index }}">
         
         <div>
           <!-- Compact Thumbnail / Preview -->
-          <div class="relative rounded-xl overflow-hidden border border-white/10 bg-slate-950/80 mb-5 aspect-[16/9]">
+          <div
+            class="relative rounded-xl overflow-hidden border border-white/10 bg-slate-950/80 mb-5 aspect-[16/9]"
+            data-cursor="{% if project.id == 'ola-dashboard' %}Explore Ola BI{% elif project.id == 'documind' %}View DocuMind{% else %}View Tracker{% endif %}"
+            {% if project.id == 'ola-dashboard' %}data-cursor-theme="accent"{% endif %}
+          >
             <img 
               src="{{ project.preview_image }}" 
               alt="{{ project.title }}" 
@@ -43,7 +47,7 @@
             </div>
             <div class="absolute bottom-3 right-3">
               <span class="px-2 py-0.5 rounded text-[10px] font-mono backdrop-blur-md bg-slate-950/80 text-slate-300 border border-white/10">
-                {% if project.id == 'documind' %}570+ Tests • Next.js 14{% else %}Drizzle + Recharts{% endif %}
+                {% if project.id == 'documind' %}570+ Tests • Next.js 14{% elif project.id == 'expenses-tracker' %}Drizzle + Recharts{% else %}100K Rows • 5 Pages{% endif %}
               </span>
             </div>
           </div>
@@ -81,8 +85,8 @@
         <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
           <div class="flex items-center gap-3 text-xs">
             {% if project.live_url and project.live_url != project.github_url %}
-            <a href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white font-semibold flex items-center gap-1 transition-colors" title="Launch Demo">
-              <span>Live</span>
+            <a href="{{ project.live_url }}" {% if project.live_url.startswith('http') %}target="_blank" rel="noopener noreferrer"{% endif %} class="text-slate-300 hover:text-white font-semibold flex items-center gap-1 transition-colors" title="Launch Demo">
+              <span>{% if project.id == 'ola-dashboard' %}Interactive{% else %}Live{% endif %}</span>
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
               </svg>
@@ -98,7 +102,7 @@
           </div>
 
           <!-- Direct Link to Detailed Page -->
-          <a href="/projects#{{ project.id }}" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-200 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/25 hover:text-white flex items-center gap-1.5 transition-all group-hover:translate-x-0.5">
+          <a href="/projects#{{ project.id }}" data-cursor="View details" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-200 bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/25 hover:text-white flex items-center gap-1.5 transition-all group-hover:translate-x-0.5">
             <span>View Details</span>
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
@@ -114,10 +118,10 @@
     <div class="mt-12 glass-panel p-6 sm:p-8 border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6 bg-slate-900/60 reveal-on-scroll">
       <div>
         <h4 class="font-heading font-bold text-lg text-white mb-1">
-          Want to inspect the complete architectures &amp; telemetry?
+          Want to inspect the complete architectures &amp; interactive Power BI telemetry?
         </h4>
         <p class="text-xs sm:text-sm text-slate-400">
-          Explore complete vector pipelines, database schema models, test suites, and system specifications.
+          Explore the interactive Ola Ride Bookings dashboard, vector pipelines, database schema models, and system specifications.
         </p>
       </div>
 
